@@ -1,35 +1,43 @@
-# Báo cáo kiểm tra và chỉnh sửa website
+# Báo cáo rà soát mã nguồn – Tiếng Anh Giao Tiếp Biên Hòa
 
-## Phạm vi
-- `index(6).html` (HTML/CSS/JavaScript, khoảng 218 KB ban đầu)
-- `industrial_lessons.json` (100 bài, 10 nhóm chuyên môn)
+## Phạm vi kiểm tra
+- `index.html`: HTML/CSS/JavaScript và dữ liệu Industrial được nhúng.
+- `industrial_lessons.json`: dữ liệu nguồn có thể biên tập.
+- `robots.txt`, `sitemap.xml`, `README.txt` và các tệp cấu hình/schema đi kèm.
 
-## Lỗi kỹ thuật đã xử lý
-1. **Phụ thuộc đường dẫn dữ liệu rời:** trang gọi `data/industrial_lessons.json`; khi chỉ upload HTML, khu vực Industrial không có dữ liệu. Phiên bản mới nhúng dữ liệu để HTML chạy độc lập, đồng thời giữ JSON riêng trong gói triển khai để chỉnh sửa về sau.
-2. **Sai tên trường trình độ:** dữ liệu dùng `language_level`, giao diện cũ chỉ đọc `level`, dẫn đến hiển thị mức mặc định. Đã sửa để ưu tiên `language_level`.
-3. **Tìm kiếm Industrial quá hẹp:** trước đây chỉ tìm tiêu đề và nhóm; hiện tìm cả từ vựng, IPA, câu mẫu, bản dịch, nội dung, bài tập và checklist, đồng thời không phân biệt dấu tiếng Việt.
-4. **Bộ chọn thư viện không hoạt động:** dropdown 100 thư viện không liên kết với dữ liệu 100 chủ đề. Đã bỏ điều khiển gây hiểu nhầm và sửa số liệu thành 10 nhóm chuyên môn, 100 chủ đề bản thảo, 10 thành tố/bài.
-5. **Thiếu dự phòng khi tải dữ liệu:** đã thêm kiểm tra dữ liệu nhúng, xác thực cấu trúc cơ bản và thông báo lỗi thân thiện.
-6. **Lưu tiến độ có thể gặp dữ liệu Local Storage sai định dạng:** đã thêm kiểm tra kiểu dữ liệu trước khi thao tác với danh sách câu lưu và tiến độ.
-7. **Tìm kiếm tổng quát dùng danh sách phần tử chụp một lần:** chuyển sang truy vấn động khi người dùng tìm kiếm và chuẩn hóa dấu tiếng Việt.
-8. **Tải thừa tích hợp Supabase không cấu hình:** bỏ hai script bên ngoài không cần thiết; dữ liệu tĩnh chạy trực tiếp, không phụ thuộc khóa/API.
-9. **SEO kỹ thuật:** bổ sung robots meta, `robots.txt` và `sitemap.xml` cho URL Pages hiện tại.
+## Kết quả xác minh trực tiếp
+- `industrial_lessons.json` là JSON hợp lệ, có 100 bản ghi.
+- Có 10 nhóm chuyên môn, mỗi nhóm 10 chủ đề.
+- Mỗi chủ đề có 10 thành tố học tập.
+- Cả 100 bản ghi đều mang `review_status: draft_for_teacher_review`.
+- HTML có 54 ID và không phát hiện ID trùng.
+- Các đường dẫn asset cục bộ đang được tham chiếu trong HTML không bị thiếu; `robots.txt` và `sitemap.xml` có mặt ở thư mục gốc.
+- Sáu khối JavaScript thực thi nội tuyến đã được trích xuất và kiểm tra bằng `node --check`; tất cả đều qua cú pháp. Khối JSON-LD và khối dữ liệu JSON không phải JavaScript thực thi nên không tính vào phép thử này.
+- Dữ liệu bài học được nhúng trong `index.html`. Đường dẫn dự phòng được chuẩn hóa về `industrial_lessons.json` ở cùng thư mục gốc.
 
-## Kết quả kiểm tra tự động
-- JSON hợp lệ: 100 bản ghi.
-- Mỗi bản ghi có 10 thành tố; không có tiêu đề bài trùng nhau.
-- 10 nhóm chuyên môn, mỗi nhóm 10 bài.
-- HTML parse được; không phát hiện ID trùng lặp.
-- Các khối JavaScript nội tuyến vượt qua `node --check`.
-- Đã kiểm tra cấu trúc ZIP và các tệp triển khai.
-- Không thể xác nhận hành vi trên máy chủ Cloudflare Pages thực tế trong phiên này; cần deploy thử và kiểm tra trên tên miền thật.
+## Cải tiến trong bản rà soát này
+1. Thống nhất tiêu đề, mô tả SEO, Open Graph và Schema.org theo thương hiệu “Tiếng Anh Giao Tiếp Biên Hòa”.
+2. Thêm liên kết bỏ qua điều hướng để hỗ trợ bàn phím và trình đọc màn hình.
+3. Làm rõ trạng thái “Bản thảo · chờ thẩm định” ngay trong từng kết quả Industrial, không chỉ ở phần chi tiết.
+4. Đổi tiêu đề thư viện từ “chuyên mục thực tế” thành “chuyên mục bản thảo” để tránh hàm ý nội dung đã được thẩm định.
+5. Thêm tự chọn chủ đề đầu tiên, tự chuyển chủ đề phù hợp khi kết quả tìm kiếm thay đổi và hỗ trợ đường dẫn neo đến từng bài Industrial.
+6. Đặt vùng đếm kết quả ở trạng thái thông báo trợ năng (`role=status`, `aria-live`).
+7. Sửa đường dẫn JSON dự phòng để khớp cấu trúc triển khai thực tế: `industrial_lessons.json` ở thư mục gốc.
+8. Cập nhật hướng dẫn triển khai và cảnh báo về dữ liệu lưu tiến độ Local Storage.
 
-## Vấn đề nội dung còn cần biên tập chuyên môn
-- Cả 100 bài đang mang trạng thái `draft_for_teacher_review`; không được giới thiệu là nội dung đã kiểm duyệt.
-- 100/100 bài đang dùng cùng một bộ 3 lỗi thường gặp; cần thay bằng lỗi đặc thù từng chủ đề.
-- Các câu mẫu dạng `Please compare the actual output with ...` có tính khuôn mẫu; một số chủ đề không kết hợp tự nhiên với động từ/cụm từ `compare ... with ...`.
-- Trình độ hiện đều ghi `A2–B2`; cần phân tầng chính xác theo độ khó của từng chủ đề.
-- IPA cần được giáo viên/biên tập viên đối chiếu từ điển uy tín trước khi xuất bản.
+## Vấn đề nội dung cần xử lý trước khi gọi là bản 10/10
+- 100/100 bài đều gắn cùng mức `A2–B2`; chưa có phân tầng độ khó theo chủ đề.
+- Cả 100 bài lặp lại cùng một bộ ba lỗi thường gặp; các lỗi này không đặc thù cho từng chủ đề Industrial.
+- Nhiều đoạn kiến thức cốt lõi và câu mẫu có cấu trúc khuôn mẫu, chưa đủ tính chuyên biệt theo từng vai trò/công đoạn.
+- IPA được ghi chú là tham khảo và vẫn cần đối chiếu từ điển phát âm đáng tin cậy.
+- Dịch thuật và thuật ngữ nhà máy cần người có chuyên môn/người làm tại doanh nghiệp rà soát.
 
-## Cách triển khai
-Giải nén `website-deploy-package.zip` và upload **toàn bộ nội dung bên trong** lên Cloudflare Pages. `index.html` tự chứa dữ liệu bài học; thư mục `data/` giữ bản JSON nguồn có thể biên tập. Nếu đổi sang tên miền riêng, cập nhật canonical, `og:url`, URL trong `robots.txt` và `sitemap.xml`.
+Không tự động đổi trạng thái bài học sang `published`. Nội dung kỹ thuật và an toàn phải được đối chiếu với SOP, tiêu chuẩn và quy định hiện hành của doanh nghiệp; website không thay thế các tài liệu đó.
+
+## Giới hạn kiểm thử
+- Chưa chạy kiểm thử trình duyệt thực tế (desktop/mobile), kiểm thử tương tác end-to-end, Lighthouse/Core Web Vitals hoặc kiểm thử trên môi trường Cloudflare Pages đã deploy.
+- Chưa xác nhận hiệu lực lập chỉ mục, rich results, chia sẻ mạng xã hội hoặc tốc độ tải trên mạng di động thực tế.
+- Vì vậy, đây là rà soát mã nguồn tĩnh và kiểm tra cú pháp, không phải chứng nhận chất lượng production hay cam kết điểm 10/10.
+
+## Triển khai
+Giải nén gói ZIP và tải toàn bộ nội dung bên trong lên thư mục gốc của Cloudflare Pages. Giữ `index.html` và `industrial_lessons.json` cùng cấp. Sau khi deploy, kiểm tra lại URL thật trên điện thoại và máy tính.
