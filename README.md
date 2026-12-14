@@ -1,27 +1,29 @@
-# English for Work — Tiếng Anh Giao Tiếp Biên Hòa
+# Tiếng Anh Giao Tiếp Biên Hòa
 
-Website tĩnh, responsive, không cần backend hoặc bước build.
+Website tĩnh (HTML/CSS/JS thuần), không cần backend, không cần bước build.
 
-## Tính năng
-- 15 thư viện kiến thức, tìm kiếm và lọc theo nhóm.
-- Mẫu câu song ngữ cho họp, email, nhà máy, phỏng vấn.
-- Text-to-speech bằng Speech Synthesis của trình duyệt.
-- Lưu câu, theo dõi tiến độ bằng localStorage.
-- Quiz 8 câu có phản hồi và giải thích.
-- Chế độ sáng/tối, menu mobile, FAQ, SEO cơ bản.
-- Không cần API key hoặc package.
+## Cấu trúc
+- `index.html` — toàn bộ trang (CSS và JS nội tuyến).
+- `industrial_lessons.json` — dữ liệu 100 bài tiếng Anh công nghiệp (đang là bản thảo chờ thẩm định). Trang tải file này bằng `fetch`, nên phải chạy qua HTTP.
+- `assets/` — logo/favicon, icon PWA, banner khóa học.
+- `robots.txt`, `sitemap.xml`, `_headers`, `manifest.webmanifest`, `404.html` — cấu hình SEO, bảo mật, cache.
+- `dev-docs/` — tài liệu và mã cũ của người phát triển (SQL, app.js/styles.css cũ, báo cáo rà soát). Không dùng trên trang, bị chặn index.
 
-## Chạy thử
-Mở `index.html` trực tiếp hoặc chạy `python -m http.server 8000`.
+## Chạy thử trên máy
+Không mở trực tiếp bằng file:// (trình duyệt chặn `fetch`). Chạy:
 
-## Deploy GitHub Pages
-1. Upload toàn bộ file trong thư mục này lên repository.
-2. Vào Settings → Pages.
-3. Chọn Deploy from a branch, branch `main`, folder `/ (root)`.
-4. Save.
+    python3 -m http.server 8000
 
-## Deploy Cloudflare Pages
-Framework preset: None. Build command để trống. Build output directory: `/`.
+rồi mở http://localhost:8000
 
-## Ghi chú
-Audio là giọng đọc tổng hợp trên thiết bị, không phải bản thu người bản ngữ. IPA trong mẫu câu mang tính tham khảo và nên được giáo viên chuyên môn rà soát trước khi xuất bản chính thức. Dữ liệu học tập lưu trên trình duyệt hiện tại, không đồng bộ giữa thiết bị.
+## Triển khai Cloudflare Pages
+Framework preset: None. Build command: để trống. Build output directory: `/`.
+
+## Sửa nội dung Industrial
+Sửa `industrial_lessons.json` (mỗi bài có `review_status`). Chỉ đổi sang `published` sau khi giáo viên/chuyên gia nhà máy đã duyệt.
+
+## Lưu ý
+- Audio là giọng đọc tổng hợp của trình duyệt, không phải bản thu người bản ngữ.
+- IPA mang tính tham khảo, cần giáo viên đối chiếu trước khi xuất bản chính thức.
+- Tiến độ học và câu đã lưu nằm trong localStorage của trình duyệt, không đồng bộ giữa thiết bị.
+- Trước khi dùng Cloudflare Web Analytics: bật trong dashboard Pages (CSP trong `_headers` đã cho phép).

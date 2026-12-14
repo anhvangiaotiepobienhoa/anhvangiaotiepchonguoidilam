@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /dev-docs/
 
 Sitemap: https://anhvangiaotiepchonguoidilam.pages.dev/sitemap.xml
