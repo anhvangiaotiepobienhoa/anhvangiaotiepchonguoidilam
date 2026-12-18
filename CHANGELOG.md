@@ -8,3 +8,9 @@
 - Loại bỏ nút gọi/Zalo nổi và bản đồ trung tâm khỏi trải nghiệm học tập.
 - Giữ nguyên trạng thái bản thảo của 100 bài tiếng Anh công nghiệp, không giả định đã được chuyên gia duyệt.
 - Cập nhật hướng dẫn triển khai và quyền riêng tư của tiến độ Local Storage.
+
+
+## 2026-12-18 – Mở rộng chiều ngang bố cục
+- Tăng chiều rộng vùng nội dung trên màn hình desktop, giới hạn tối đa 1680px để tránh dòng văn bản quá dài.
+- Điều chỉnh lưới thư viện và mẫu câu trên màn hình lớn để tận dụng không gian ngang.
+- Giữ lề an toàn và bố cục một cột phù hợp trên điện thoại.

@@ -4,3 +4,24 @@
 @media(max-width:700px){.wrap{width:calc(100% - 32px)}header{height:66px}.nav{gap:10px}.menu{display:block}.nav nav{display:none;position:absolute;top:66px;left:0;right:0;background:white;padding:12px 22px;box-shadow:var(--shadow);flex-direction:column;gap:0}.nav nav.open{display:flex}.nav nav a{padding:11px;border-bottom:1px solid var(--line)}body.dark .nav nav{background:#142238}.cta.small{display:none}.hero{padding-top:55px}.hero-grid,.split,.practice,.industry,.faq{grid-template-columns:1fr;gap:28px}.hero h1{font-size:42px}.hero-grid{gap:35px}.stats{margin-top:40px;grid-template-columns:repeat(2,1fr);gap:15px}.stats div{padding:0;border:0}.section{padding:62px 0}.features{grid-template-columns:1fr;margin-top:27px}.features article{padding:19px}.levels{grid-template-columns:repeat(2,1fr)}.heading>small{display:none}.toolbar{align-items:stretch;flex-direction:column}.toolbar input{width:100%}.library-grid{grid-template-columns:1fr}.phrase-grid{grid-template-columns:1fr}.study-grid{grid-template-columns:1fr}.footer{flex-wrap:wrap}.footer p{order:3;flex-basis:100%}.faq{gap:18px}}
 @media(max-width:390px){.hero h1{font-size:35px}.actions{flex-direction:column}.levels{grid-template-columns:1fr}.stats b{font-size:21px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Wide-screen layout: let the learning content use the page width */
+.wrap{
+  width:calc(100% - clamp(40px, 5vw, 104px));
+  max-width:1680px;
+  margin-inline:auto;
+}
+@media (min-width:1400px){
+  .library-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .features{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .phrase-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .hero-grid{grid-template-columns:minmax(0,1.1fr) minmax(360px,.8fr);gap:clamp(48px,5vw,96px)}
+  .split,.practice,.industry,.faq{gap:clamp(48px,5vw,96px)}
+}
+@media (min-width:1800px){
+  .wrap{width:calc(100% - 112px)}
+}
+@media (max-width:700px){
+  .wrap{width:calc(100% - 32px)}
+}
