@@ -25,3 +25,13 @@ Framework preset: None. Build command: để trống. Build output directory: `/
 - Âm thanh là giọng đọc tổng hợp có sẵn trên thiết bị, không phải bản thu người bản ngữ.
 - IPA là tham khảo, cần giáo viên đối chiếu.
 - 100 bài Industrial đang ở trạng thái bản thảo chờ thẩm định; không tự đổi sang `published`. Nội dung không thay thế SOP, quy định an toàn hoặc quy trình được doanh nghiệp phê duyệt.
+
+
+## Bản nâng cấp SEO nội dung
+- Thêm 10 trang học chuyên sâu theo ngành nghề/vị trí dưới các thư mục URL riêng, có title, description, canonical, Open Graph, BreadcrumbList và FAQ schema riêng.
+- Mỗi trang có từ vựng, mẫu câu song ngữ, hội thoại, lỗi thường gặp, FAQ và kế hoạch tự học; có liên kết nội bộ qua lại và về trang chủ.
+- `sitemap.xml` đã liệt kê trang chủ và 10 trang học chuyên sâu; `robots.txt` trỏ đúng sitemap.
+- Trang chủ có cụm liên kết bài học theo ngành để người học và công cụ tìm kiếm dễ khám phá.
+- Thư viện công nghiệp dùng URL JSON cùng origin và có thông báo/nút thử tải lại khi lỗi.
+
+Triển khai: tải toàn bộ nội dung bên trong thư mục dự án lên thư mục gốc repository GitHub. Giữ nguyên các thư mục `tieng-anh-*/index.html`; Cloudflare Pages sẽ phục vụ URL dạng `/tieng-anh-san-xuat/`. Không cần build command.

@@ -14,3 +14,9 @@
 - Tăng chiều rộng vùng nội dung trên màn hình desktop, giới hạn tối đa 1680px để tránh dòng văn bản quá dài.
 - Điều chỉnh lưới thư viện và mẫu câu trên màn hình lớn để tận dụng không gian ngang.
 - Giữ lề an toàn và bố cục một cột phù hợp trên điện thoại.
+
+
+## 2026-12-18 — SEO & bài học chuyên sâu
+- Thêm 10 landing pages học tiếng Anh theo ngành nghề với nội dung riêng, schema và canonical.
+- Mở rộng sitemap, internal links và metadata trang chủ.
+- Cải thiện thông báo lỗi và khả năng tải lại thư viện công nghiệp.
