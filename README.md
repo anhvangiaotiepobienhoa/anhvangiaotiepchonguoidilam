@@ -1,37 +1,51 @@
-# Tiếng Anh Giao Tiếp Biên Hòa — thư viện tự học miễn phí
+# Tiếng Anh Giao Tiếp Cho Người Đi Làm
 
-Website tĩnh HTML/CSS/JavaScript, không cần tài khoản, không cần đăng nhập, không có backend và không cần bước build. Người học có thể mở trang và học ngay.
+Website tĩnh nhiều trang cho Cloudflare Pages. Mỗi `ten-trang.html` ở thư mục gốc chạy tại URL `/ten-trang`.
 
-## Cấu trúc
-- `index.html`: trang học, điều hướng, bài học, công cụ luyện tập và dữ liệu vị trí công việc.
-- `industrial_lessons.json`: 100 chuyên mục tiếng Anh công nghiệp; hiện vẫn được đánh dấu bản thảo chờ giáo viên/chuyên gia rà soát.
-- `course-banner.png`, `course-banner.webp`, icon và favicon: tài nguyên hiển thị.
-- `robots.txt`, `sitemap.xml`, `_headers`, `manifest.webmanifest`, `404.html`: cấu hình triển khai.
-- `app.js`, `styles.css`, `schema.sql`, `seed_industrial.sql`: tài liệu/mã nguồn cũ không được trang chính tải trực tiếp.
+## Sửa SEO ở đâu
+Chỉ một tệp: `seo.config.json`.
+- `site`: tên, địa chỉ, SĐT, tên miền, mã GTM.
+- `pages`: tiêu đề (≤60), mô tả (120–158), keywords, hashtags, H1, tên trên menu của từng tab và bài. Khóa `""` là trang chủ.
+- `templates`: mẫu cho trang tự tạo (vị trí, ngành, chủ đề, bài công nghiệp). Muốn viết riêng một trang: thêm `"ten-trang": { "title": "..." }` vào `pages`.
+- `site.indexDraftLessons`: đổi thành `false` để 100 bài bản thảo không bị Google lập chỉ mục.
 
-## Chạy thử
-Không mở `index.html` trực tiếp bằng `file://` nếu muốn tải dữ liệu JSON. Chạy `python3 -m http.server 8000`, sau đó mở `http://localhost:8000`.
+Sửa xong thì đẩy lên GitHub; Actions tự build. Chạy tay: `node build.mjs && node check.mjs`.
 
-## Triển khai Cloudflare Pages
-Framework preset: None. Build command: để trống. Build output directory: `/`. Tải nội dung thư mục này lên thư mục gốc của repository. Giữ `index.html` và `industrial_lessons.json` cùng cấp.
+## Sửa nội dung
+| Tệp | Nội dung |
+|---|---|
+| `content-tabs.tpl` | Các tab |
+| `content-guides.tpl` | 10 bài theo ngành |
+| `data.json` | Mẫu câu theo ngành/đời sống, vị trí, quiz, IPA, bản đồ |
+| `industrial_lessons.json` | 100 bài công nghiệp |
+| `build.mjs` | Khung trang, nội dung trang chủ, khóa học, liên hệ |
 
-## Tính năng học tập
-- Tìm kiếm nội dung, lộ trình A1–C1, mẫu câu song ngữ và audio bằng giọng đọc trình duyệt.
-- Bộ lọc học theo ngành và 25 vị trí công việc; có từ vựng, câu mẫu, sao chép và luyện nói.
-- Tiến độ học và câu đã lưu sử dụng Local Storage của trình duyệt, không đồng bộ giữa thiết bị và không gửi lên máy chủ.
-- Không có form đăng ký, đăng nhập hoặc paywall.
+Không sửa trực tiếp các tệp `.html` (trừ `404.html`): lần build sau sẽ ghi đè.
 
-## Lưu ý học liệu
-- Âm thanh là giọng đọc tổng hợp có sẵn trên thiết bị, không phải bản thu người bản ngữ.
-- IPA là tham khảo, cần giáo viên đối chiếu.
-- 100 bài Industrial đang ở trạng thái bản thảo chờ thẩm định; không tự đổi sang `published`. Nội dung không thay thế SOP, quy định an toàn hoặc quy trình được doanh nghiệp phê duyệt.
+## Thêm tab mới
+1. Thêm vào `content-tabs.tpl`:
+   ```
+   <template data-id="lich-hoc">
+   <p>Nội dung...</p>
+   </template>
+   ```
+2. Thêm vào `pages` trong `seo.config.json` mục `"lich-hoc"` đủ 6 trường: `nav`, `title`, `description`, `keywords`, `hashtags`, `h1`.
 
+Tab tự vào menu và sitemap. H1 lấy từ cấu hình, nên nội dung chỉ dùng từ `<h2>` trở xuống.
 
-## Bản nâng cấp SEO nội dung
-- Thêm 10 trang học chuyên sâu theo ngành nghề/vị trí dưới các thư mục URL riêng, có title, description, canonical, Open Graph, BreadcrumbList và FAQ schema riêng.
-- Mỗi trang có từ vựng, mẫu câu song ngữ, hội thoại, lỗi thường gặp, FAQ và kế hoạch tự học; có liên kết nội bộ qua lại và về trang chủ.
-- `sitemap.xml` đã liệt kê trang chủ và 10 trang học chuyên sâu; `robots.txt` trỏ đúng sitemap.
-- Trang chủ có cụm liên kết bài học theo ngành để người học và công cụ tìm kiếm dễ khám phá.
-- Thư viện công nghiệp dùng URL JSON cùng origin và có thông báo/nút thử tải lại khi lỗi.
+## Thêm bài viết mới
+Tương tự, nhưng thêm vào `content-guides.tpl`, có `data-name` và dòng `<!--H1-->` ở chỗ đặt tiêu đề:
+```
+<template data-id="viet-email-xin-nghi" data-name="Viết email xin nghỉ">
+<!--H1-->
+<p>Nội dung...</p>
+</template>
+```
+Bài tự vào trang "Bài học theo ngành", trang chủ và sitemap.
 
-Triển khai: tải toàn bộ nội dung bên trong thư mục dự án lên thư mục gốc repository GitHub. Giữ nguyên các thư mục `tieng-anh-*/index.html`; Cloudflare Pages sẽ phục vụ URL dạng `/tieng-anh-san-xuat/`. Không cần build command.
+Đổi tên đường dẫn của trang đã có trên Google thì phải thêm chuyển hướng 301 (xem chỗ ghi `_redirects` trong `build.mjs`).
+
+## Ghi chú
+- `_redirects`, `_headers`, `robots.txt`, `sitemap.xml`, `llms.txt`, `search-index.json`, `build-manifest.json` do build sinh ra.
+- Không xóa `build-manifest.json`: nó giữ ngày `lastmod`.
+- `schema.sql`, `seed_industrial.sql` và các báo cáo `.md` cũ không được website sử dụng.

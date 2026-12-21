@@ -1,0 +1,359 @@
+{
+  "site": {
+    "url": "https://anhvangiaotiepchonguoidilam.pages.dev",
+    "name": "Tiếng Anh Giao Tiếp Cho Người Đi Làm",
+    "contactName": "Thầy Trần",
+    "phone": "0903 774 745",
+    "phoneRaw": "0903774745",
+    "streetAddress": "19/6 Đường Thầy Trần, khu phố 6",
+    "ward": "phường Long Bình",
+    "city": "tp Đồng Nai",
+    "areaServed": "Biên Hoà, Đồng Nai",
+    "latitude": 10.9677266,
+    "longitude": 106.8939123,
+    "image": "course-banner.png",
+    "gtm": "GTM-52TWBDX8",
+    "year": 2026,
+    "indexDraftLessons": true
+  },
+  "pages": {
+    "": {
+      "nav": "Giới thiệu",
+      "title": "Tiếng Anh giao tiếp cho người đi làm tại Biên Hoà",
+      "description": "Tiếng Anh giao tiếp cho người đi làm tại Biên Hoà: khóa học của Thầy Trần và thư viện tự học miễn phí. Gọi hoặc Zalo 0903 774 745.",
+      "keywords": "tiếng anh giao tiếp cho người đi làm, tiếng anh giao tiếp biên hoà, tiếng anh giao tiếp",
+      "hashtags": "#TiengAnhGiaoTiep #NguoiDiLam #BienHoa",
+      "h1": "Tiếng Anh giao tiếp cho người đi làm tại Biên Hoà"
+    },
+    "khoa-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam": {
+      "nav": "Khóa học",
+      "title": "Khóa học anh văn giao tiếp cho người đi làm",
+      "description": "Khóa anh văn giao tiếp cho người đi làm tại Long Bình: chào hỏi, trao đổi công việc, hỏi lại, phản hồi, họp và thuyết trình. Liên hệ Thầy Trần.",
+      "keywords": "anh văn giao tiếp cho người đi làm, khóa học tiếng anh giao tiếp, học anh văn giao tiếp",
+      "hashtags": "#KhoaHocAnhVan #AnhVanGiaoTiep #ThayTran",
+      "h1": "Khóa học anh văn giao tiếp cho người đi làm"
+    },
+    "lien-he": {
+      "nav": "Liên hệ",
+      "title": "Anh văn giao tiếp Biên Hoà: địa chỉ, liên hệ",
+      "description": "Học anh văn giao tiếp Biên Hoà tại 19/6 Đường Thầy Trần, khu phố 6, phường Long Bình, tp Đồng Nai. Điện thoại và Zalo Thầy Trần: 0903 774 745.",
+      "keywords": "anh văn giao tiếp biên hoà, lớp tiếng anh long bình, liên hệ thầy trần",
+      "hashtags": "#AnhVanGiaoTiepBienHoa #LongBinh #LienHe",
+      "h1": "Liên hệ học anh văn giao tiếp tại Biên Hoà"
+    },
+    "lo-trinh": {
+      "nav": "Lộ trình A1–C1",
+      "title": "Lộ trình tiếng Anh giao tiếp A1 đến C1",
+      "description": "Lộ trình học tiếng Anh giao tiếp theo khung CEFR từ A1 đến C1: mỗi bậc làm được gì trong công việc và nên tập trung học phần nào trước.",
+      "keywords": "lộ trình tiếng anh giao tiếp, trình độ A1 C1, khung CEFR",
+      "hashtags": "#LoTrinhTiengAnh #CEFR #A1C1",
+      "h1": "Lộ trình tiếng Anh giao tiếp theo trình độ A1–C1"
+    },
+    "ky-nang": {
+      "nav": "Bốn kỹ năng",
+      "title": "Bốn kỹ năng anh văn giao tiếp cần luyện",
+      "description": "Luyện anh văn giao tiếp đủ bốn kỹ năng nghe, nói, đọc, viết: cách tập ngắn gọn hằng ngày dành cho người đi làm bận rộn, ít thời gian.",
+      "keywords": "anh văn giao tiếp, luyện nghe nói đọc viết, kỹ năng tiếng anh",
+      "hashtags": "#AnhVanGiaoTiep #LuyenNghe #LuyenNoi",
+      "h1": "Bốn kỹ năng anh văn giao tiếp"
+    },
+    "ngu-phap-tu-vung": {
+      "nav": "Ngữ pháp và từ vựng",
+      "title": "Ngữ pháp, từ vựng tiếng Anh cho công việc",
+      "description": "Ngữ pháp và từ vựng cần thiết khi giao tiếp ở công ty: các thì hay dùng, câu lịch sự, collocation và cụm động từ để học trước tiên.",
+      "keywords": "ngữ pháp tiếng anh giao tiếp, từ vựng công việc, collocation, phrasal verb",
+      "hashtags": "#NguPhap #TuVungTiengAnh #Collocation",
+      "h1": "Ngữ pháp và từ vựng tiếng Anh cho công việc"
+    },
+    "tieng-anh-cong-so": {
+      "nav": "Tiếng Anh công sở",
+      "title": "Tiếng Anh công sở, anh văn công sở theo tình huống",
+      "description": "Mẫu câu tiếng Anh công sở song ngữ cho họp, email, điện thoại, thuyết trình, phỏng vấn và xã giao. Có nút nghe cho người học anh văn công sở.",
+      "keywords": "tiếng anh công sở, anh văn công sở, mẫu câu công sở",
+      "hashtags": "#TiengAnhCongSo #AnhVanCongSo #EmailTiengAnh",
+      "h1": "Tiếng Anh công sở theo tình huống"
+    },
+    "phat-am": {
+      "nav": "Phát âm",
+      "title": "Phát âm tiếng Anh cho người Việt đi làm",
+      "description": "Sửa lỗi phát âm người Việt hay gặp: âm cuối, trọng âm từ, ngữ điệu, nối âm và cách dùng bảng IPA để đồng nghiệp, khách hàng dễ hiểu bạn.",
+      "keywords": "phát âm tiếng anh, trọng âm, âm cuối, IPA",
+      "hashtags": "#PhatAm #IPA #TrongAm",
+      "h1": "Phát âm tiếng Anh cho người đi làm"
+    },
+    "phuong-phap": {
+      "nav": "Phương pháp luyện tập",
+      "title": "Phương pháp luyện nói tiếng Anh cho người bận",
+      "description": "Năm cách luyện nói dễ duy trì: shadowing, học theo tình huống, ghi âm bản thân, ôn lặp lại ngắt quãng và luyện nói cùng người khác.",
+      "keywords": "luyện nói tiếng anh, shadowing, ôn lặp lại ngắt quãng",
+      "hashtags": "#Shadowing #LuyenNoiTiengAnh #TuHoc",
+      "h1": "Phương pháp luyện nói tiếng Anh"
+    },
+    "nganh-nghe": {
+      "nav": "Mẫu câu theo ngành nghề",
+      "title": "Mẫu câu tiếng Anh giao tiếp theo ngành nghề",
+      "description": "Mẫu câu tiếng Anh giao tiếp song ngữ theo 15 ngành nghề, từ công nghệ, y tế, giáo dục đến sản xuất và logistics, kèm nút nghe từng câu.",
+      "keywords": "mẫu câu tiếng anh theo ngành, english by profession",
+      "hashtags": "#MauCauTiengAnh #NganhNghe #EnglishForWork",
+      "h1": "Mẫu câu tiếng Anh theo ngành nghề"
+    },
+    "vi-tri-cong-viec": {
+      "nav": "Theo vị trí công việc",
+      "title": "Tiếng Anh theo 25 vị trí công việc",
+      "description": "Chọn chức danh của bạn để học nhiệm vụ giao tiếp, từ vựng trọng tâm, câu song ngữ và gợi ý luyện nói cho 25 vị trí công việc phổ biến.",
+      "keywords": "tiếng anh theo vị trí, english by job role, tiếng anh cho nhân viên",
+      "hashtags": "#ViTriCongViec #JobRole #TiengAnhNhanVien",
+      "h1": "Học tiếng Anh theo vị trí công việc"
+    },
+    "bai-hoc-chuyen-sau": {
+      "nav": "Bài học theo ngành",
+      "title": "10 bài học tiếng Anh chuyên sâu theo ngành",
+      "description": "Mười bài học theo ngành với từ vựng, mẫu câu song ngữ, hội thoại, lỗi thường gặp, câu hỏi và kế hoạch tự học 20 phút cho người đi làm.",
+      "keywords": "bài học tiếng anh chuyên ngành, hội thoại công việc",
+      "hashtags": "#TiengAnhChuyenNganh #BaiHoc #HoiThoai",
+      "h1": "Bài học tiếng Anh theo ngành nghề"
+    },
+    "doi-song": {
+      "nav": "Chủ đề đời sống",
+      "title": "Tiếng Anh giao tiếp đời sống hằng ngày",
+      "description": "Câu tiếng Anh giao tiếp cho du lịch, mua sắm, ăn uống, khám bệnh, hỏi đường, thuê nhà và kết bạn, có bản dịch tiếng Việt và nút nghe.",
+      "keywords": "tiếng anh giao tiếp hằng ngày, tiếng anh du lịch, tiếng anh mua sắm",
+      "hashtags": "#TiengAnhDoiSong #DuLich #EverydayEnglish",
+      "h1": "Chủ đề tiếng Anh giao tiếp đời sống"
+    },
+    "thuat-ngu": {
+      "nav": "Thuật ngữ",
+      "title": "Thuật ngữ học tiếng Anh: CEFR, IPA, shadowing",
+      "description": "Giải thích ngắn gọn các thuật ngữ hay gặp khi học tiếng Anh: CEFR, collocation, phrasal verb, register, shadowing, small talk và IPA.",
+      "keywords": "thuật ngữ học tiếng anh, CEFR là gì, collocation là gì",
+      "hashtags": "#ThuatNgu #HocTiengAnh #SmallTalk",
+      "h1": "Thuật ngữ học tiếng Anh"
+    },
+    "hoi-dap": {
+      "nav": "Hỏi đáp",
+      "title": "Hỏi đáp học tiếng Anh cho người đi làm",
+      "description": "Trả lời câu hỏi thường gặp: mất gốc bắt đầu từ đâu, bao lâu thì giao tiếp được, có cần học hết ngữ pháp và làm sao bớt ngại khi nói.",
+      "keywords": "mất gốc tiếng anh, học tiếng anh bao lâu, hỏi đáp",
+      "hashtags": "#HoiDap #MatGoc #FAQ",
+      "h1": "Hỏi đáp học tiếng Anh cho người đi làm"
+    },
+    "encyclopedia": {
+      "nav": "15 thư viện",
+      "title": "15 thư viện bách khoa tiếng Anh tra cứu",
+      "description": "Tra cứu theo 15 nhóm: từ vựng, ngữ pháp, phát âm, công sở, email, họp, phỏng vấn, công nghiệp và chiến lược học cho người đi làm.",
+      "keywords": "thư viện tiếng anh, tra cứu tiếng anh, english encyclopedia",
+      "hashtags": "#ThuVienTiengAnh #TraCuu #Encyclopedia",
+      "h1": "15 thư viện bách khoa tiếng Anh"
+    },
+    "knowledge-explorer": {
+      "nav": "Bản đồ nội dung",
+      "title": "Bản đồ nội dung học tiếng Anh công việc",
+      "description": "Bản đồ dẫn thẳng đến từng phần nội dung đang có trên website: từ vựng, phát âm, công sở, ngành nghề, công nghiệp và cách lập kế hoạch học.",
+      "keywords": "bản đồ học tiếng anh, mục lục bài học",
+      "hashtags": "#BanDoHocTap #MucLuc #Roadmap",
+      "h1": "Bản đồ 15 thư viện học tập"
+    },
+    "learning-hub": {
+      "nav": "Góc học tập",
+      "title": "Góc học tập: lưu câu, theo dõi tiến độ",
+      "description": "Đánh dấu 5 hoạt động học mỗi ngày và xem lại các câu tiếng Anh đã lưu. Dữ liệu nằm trên trình duyệt của bạn, không cần tạo tài khoản.",
+      "keywords": "theo dõi tiến độ học, lưu câu tiếng anh",
+      "hashtags": "#GocHocTap #TienDo #LuuCau",
+      "h1": "Góc học tập của bạn"
+    },
+    "phrase-bank": {
+      "nav": "Mẫu câu + audio",
+      "title": "Mẫu câu tiếng Anh công việc có audio và IPA",
+      "description": "Kho mẫu câu dùng ở nơi làm việc có bản dịch, phiên âm IPA tham khảo, nút nghe bằng giọng đọc của thiết bị và nút lưu câu để ôn lại.",
+      "keywords": "mẫu câu tiếng anh có audio, câu giao tiếp công việc, IPA",
+      "hashtags": "#Audio #MauCauCongViec #LuyenPhatAm",
+      "h1": "Mẫu câu công việc có phiên âm và audio"
+    },
+    "practice-center": {
+      "nav": "Luyện tập",
+      "title": "Quiz tiếng Anh công sở: kiểm tra nhanh",
+      "description": "Làm bài trắc nghiệm 5 câu về tiếng Anh công sở: deadline, yêu cầu lịch sự, bảo trì, follow up và lời kết email, có giải thích ngay.",
+      "keywords": "quiz tiếng anh, trắc nghiệm tiếng anh công sở",
+      "hashtags": "#Quiz #TracNghiem #KiemTra",
+      "h1": "Kiểm tra nhanh tiếng Anh công sở"
+    },
+    "tieng-anh-cong-nghiep": {
+      "nav": "Tiếng Anh công nghiệp",
+      "title": "Tiếng Anh công nghiệp: 100 chuyên mục nhà máy",
+      "description": "100 chuyên mục tiếng Anh nhà máy song ngữ: sản xuất, QC, bảo trì, an toàn, kho vận, giao ca. Nội dung đang là bản thảo chờ thẩm định.",
+      "keywords": "tiếng anh công nghiệp, tiếng anh nhà máy, factory english",
+      "hashtags": "#TiengAnhCongNghiep #FactoryEnglish #DongNai",
+      "h1": "Tiếng Anh công nghiệp: 100 chuyên mục bản thảo"
+    },
+    "tieng-anh-san-xuat": {
+      "nav": "Tiếng Anh sản xuất",
+      "title": "Tiếng Anh sản xuất cho người đi làm",
+      "description": "Học tiếng Anh sản xuất: mẫu câu vận hành máy, theo dõi sản lượng, báo cáo dừng chuyền, họp đầu ca và bàn giao ca tại nhà máy.",
+      "keywords": "tiếng anh sản xuất, tiếng anh công nhân, bàn giao ca",
+      "hashtags": "#TiengAnhSanXuat #NhaMay #BanGiaoCa",
+      "h1": "Tiếng Anh sản xuất cho người đi làm"
+    },
+    "tieng-anh-qc-qa": {
+      "nav": "Tiếng Anh QC, QA",
+      "title": "Tiếng Anh QC, QA cho người đi làm",
+      "description": "Học tiếng Anh QC và QA: từ vựng kiểm tra, dung sai, hàng không phù hợp, nguyên nhân gốc, hành động khắc phục, mẫu câu và hội thoại.",
+      "keywords": "tiếng anh QC, tiếng anh QA, tiếng anh chất lượng",
+      "hashtags": "#QC #QA #ChatLuong",
+      "h1": "Tiếng Anh QC, QA cho người đi làm"
+    },
+    "tieng-anh-bao-tri-ky-thuat": {
+      "nav": "Tiếng Anh bảo trì",
+      "title": "Tiếng Anh bảo trì cho người đi làm",
+      "description": "Học tiếng Anh bảo trì kỹ thuật: báo sự cố máy, bảo dưỡng định kỳ, đặt phụ tùng, ghi nhật ký bảo trì, có mẫu câu và hội thoại.",
+      "keywords": "tiếng anh bảo trì, tiếng anh kỹ thuật, maintenance english",
+      "hashtags": "#BaoTri #KyThuat #Maintenance",
+      "h1": "Tiếng Anh bảo trì cho người đi làm"
+    },
+    "tieng-anh-kho-van-logistics": {
+      "nav": "Tiếng Anh kho vận",
+      "title": "Tiếng Anh kho vận cho người đi làm",
+      "description": "Học tiếng Anh kho vận, logistics: nhập kho, xuất kho, tồn kho, kiểm đếm, giao nhận và vận chuyển, kèm mẫu câu song ngữ và hội thoại.",
+      "keywords": "tiếng anh kho vận, tiếng anh logistics, warehouse english",
+      "hashtags": "#KhoVan #Logistics #Warehouse",
+      "h1": "Tiếng Anh kho vận cho người đi làm"
+    },
+    "tieng-anh-xuat-nhap-khau": {
+      "nav": "Tiếng Anh xuất nhập khẩu",
+      "title": "Tiếng Anh xuất nhập khẩu cho người đi làm",
+      "description": "Học tiếng Anh xuất nhập khẩu: invoice, packing list, vận đơn, thông quan, lịch tàu, mẫu câu trao đổi với đối tác và hội thoại mẫu.",
+      "keywords": "tiếng anh xuất nhập khẩu, invoice, packing list, thông quan",
+      "hashtags": "#XuatNhapKhau #ThongQuan #Invoice",
+      "h1": "Tiếng Anh xuất nhập khẩu cho người đi làm"
+    },
+    "tieng-anh-ke-toan-tai-chinh": {
+      "nav": "Tiếng Anh kế toán",
+      "title": "Tiếng Anh kế toán cho người đi làm",
+      "description": "Học tiếng Anh kế toán, tài chính: hóa đơn, công nợ, đối chiếu sổ sách, dòng tiền và báo cáo, kèm mẫu câu song ngữ và hội thoại.",
+      "keywords": "tiếng anh kế toán, tiếng anh tài chính, công nợ",
+      "hashtags": "#KeToan #TaiChinh #Accounting",
+      "h1": "Tiếng Anh kế toán cho người đi làm"
+    },
+    "tieng-anh-nhan-su": {
+      "nav": "Tiếng Anh nhân sự",
+      "title": "Tiếng Anh nhân sự cho người đi làm",
+      "description": "Học tiếng Anh nhân sự HR: tuyển dụng, phỏng vấn, onboarding, nghỉ phép, đánh giá nhân viên, có từ vựng, mẫu câu và hội thoại mẫu.",
+      "keywords": "tiếng anh nhân sự, tiếng anh HR, tuyển dụng",
+      "hashtags": "#NhanSu #HR #TuyenDung",
+      "h1": "Tiếng Anh nhân sự cho người đi làm"
+    },
+    "tieng-anh-kinh-doanh-ban-hang": {
+      "nav": "Tiếng Anh bán hàng",
+      "title": "Tiếng Anh bán hàng cho người đi làm",
+      "description": "Học tiếng Anh kinh doanh, bán hàng: tư vấn, hỏi nhu cầu khách, báo giá, theo dõi sau gặp và đàm phán, kèm mẫu câu và hội thoại.",
+      "keywords": "tiếng anh bán hàng, tiếng anh kinh doanh, đàm phán",
+      "hashtags": "#BanHang #KinhDoanh #Sales",
+      "h1": "Tiếng Anh bán hàng cho người đi làm"
+    },
+    "tieng-anh-it-cong-nghe": {
+      "nav": "Tiếng Anh IT",
+      "title": "Tiếng Anh IT cho người đi làm",
+      "description": "Học tiếng Anh IT cho developer, tester và IT support: báo lỗi, review code, triển khai, hỗ trợ người dùng, kèm mẫu câu, hội thoại.",
+      "keywords": "tiếng anh IT, tiếng anh lập trình, bug report",
+      "hashtags": "#TiengAnhIT #Developer #CongNghe",
+      "h1": "Tiếng Anh IT cho người đi làm"
+    },
+    "tieng-anh-giao-tiep-cong-so": {
+      "nav": "Giao tiếp công sở",
+      "title": "Bài học tiếng Anh giao tiếp công sở",
+      "description": "Bài học giao tiếp công sở: họp, email, điện thoại, thuyết trình, phỏng vấn với từ vựng, hội thoại, lỗi thường gặp và kế hoạch tự học.",
+      "keywords": "tiếng anh giao tiếp công sở, hội thoại công sở",
+      "hashtags": "#GiaoTiepCongSo #HopHanh #HoiThoaiCongSo",
+      "h1": "Tiếng Anh giao tiếp công sở cho người đi làm"
+    }
+  },
+  "templates": {
+    "_huongDan": "Mẫu SEO cho các trang tạo tự động. {name} {group} được thay bằng dữ liệu. Nếu có nhiều mẫu, build chọn mẫu đầu tiên đúng độ dài. Muốn viết riêng cho một trang: thêm mục \"slug-trang\" vào \"pages\" (chỉ cần ghi trường muốn đổi).",
+    "office": {
+      "prefix": "cong-so-",
+      "h1": "Mẫu câu tiếng Anh công sở: {name}",
+      "title": [
+        "{name}: câu tiếng Anh công sở",
+        "Tiếng Anh công sở: {name}"
+      ],
+      "description": [
+        "Mẫu câu tiếng Anh công sở chủ đề {name}: câu song ngữ Anh – Việt, phiên âm tham khảo và nút nghe để người đi làm luyện nói.",
+        "Câu tiếng Anh công sở về {name}: song ngữ Anh – Việt, có nút nghe cho người đi làm."
+      ],
+      "keywords": "tiếng anh công sở {name}, mẫu câu {name}, anh văn công sở",
+      "hashtags": "#TiengAnhCongSo #{tag}"
+    },
+    "job": {
+      "prefix": "mau-cau-",
+      "h1": "Mẫu câu tiếng Anh ngành {name}",
+      "title": [
+        "Mẫu câu tiếng Anh ngành {name}",
+        "Tiếng Anh ngành {name}",
+        "Tiếng Anh: {name}"
+      ],
+      "description": [
+        "Mẫu câu tiếng Anh giao tiếp ngành {name}: câu song ngữ Anh – Việt dùng ngay trong công việc, có phiên âm tham khảo và nút nghe.",
+        "Câu tiếng Anh ngành {name}: song ngữ Anh – Việt cho người đi làm, có nút nghe từng câu.",
+        "Tiếng Anh ngành {name}: câu song ngữ cho người đi làm, có nút nghe."
+      ],
+      "keywords": "tiếng anh ngành {name}, mẫu câu {name}, {en}",
+      "hashtags": "#MauCauNganh #{tag}"
+    },
+    "life": {
+      "prefix": "giao-tiep-",
+      "h1": "Tiếng Anh giao tiếp: {name}",
+      "title": [
+        "Tiếng Anh giao tiếp: {name}"
+      ],
+      "description": [
+        "Câu tiếng Anh giao tiếp chủ đề {name}: song ngữ Anh – Việt cho tình huống hằng ngày, có phiên âm tham khảo và nút nghe từng câu.",
+        "Câu tiếng Anh giao tiếp về {name}: song ngữ Anh – Việt, có nút nghe từng câu."
+      ],
+      "keywords": "tiếng anh giao tiếp {name}, câu tiếng anh {en}",
+      "hashtags": "#TiengAnhDoiSong #{tag}"
+    },
+    "role": {
+      "prefix": "vi-tri-",
+      "h1": "Tiếng Anh cho {en} ({name})",
+      "title": [
+        "Tiếng Anh cho {en}",
+        "Tiếng Anh: {en}"
+      ],
+      "description": [
+        "Tiếng Anh cho {en} ({name}): nhiệm vụ giao tiếp, từ vựng trọng tâm, mẫu câu song ngữ có audio và gợi ý luyện nói một phút.",
+        "Tiếng Anh cho {en} ({name}): từ vựng, câu song ngữ có audio và bài luyện nói."
+      ],
+      "keywords": "tiếng anh cho {name}, english for {en}",
+      "hashtags": "#ViTriCongViec #{tag}"
+    },
+    "domain": {
+      "prefix": "nhom-",
+      "h1": "Tiếng Anh nhà máy: {name}",
+      "title": [
+        "Tiếng Anh nhà máy: {name}",
+        "{name}: tiếng Anh"
+      ],
+      "description": [
+        "Tiếng Anh nhà máy nhóm {name}: 10 chuyên mục có từ vựng, câu mẫu, hội thoại và luyện tập song ngữ. Bản thảo chờ thẩm định.",
+        "Nhóm {name}: 10 chuyên mục tiếng Anh nhà máy song ngữ, bản thảo chờ thẩm định."
+      ],
+      "keywords": "tiếng anh {name}, tiếng anh nhà máy {name}",
+      "hashtags": "#TiengAnhNhaMay #{tag}"
+    },
+    "lesson": {
+      "prefix": "cn-",
+      "h1": "{name}",
+      "title": [
+        "{name}: tiếng Anh nhà máy",
+        "{name} – tiếng Anh",
+        "{name}"
+      ],
+      "description": [
+        "{name}: từ vựng, IPA, mẫu câu, ví dụ song ngữ, lỗi thường gặp và bài tập cho người làm nhà máy. Bản thảo chờ thẩm định.",
+        "{name}: từ vựng, câu mẫu song ngữ và bài tập tiếng Anh nhà máy. Bản thảo chờ thẩm định.",
+        "Bài tiếng Anh nhà máy về {name}: từ vựng, mẫu câu song ngữ và bài tập. Đây là bản thảo đang chờ giáo viên thẩm định."
+      ],
+      "keywords": "{name}, tiếng anh {name}, {group}",
+      "hashtags": "#TiengAnhCongNghiep #{tag}"
+    }
+  }
+}
