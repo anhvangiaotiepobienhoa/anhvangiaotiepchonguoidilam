@@ -1,0 +1,32 @@
+name: Build and verify
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: site-build-main
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node build.cjs && node check.cjs
+      - name: Verify deterministic build
+        run: |
+          git add -A
+          node build.cjs
+          git diff --exit-code
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Build static SEO pages [skip ci]"
+            git push
+          fi
