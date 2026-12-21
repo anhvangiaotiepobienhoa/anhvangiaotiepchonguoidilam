@@ -1,16 +1,29 @@
 {
-  "name": "Tiếng Anh Giao Tiếp Biên Hòa",
+  "name": "Tiếng Anh Giao Tiếp Cho Người Đi Làm",
   "short_name": "English for Work",
   "description": "Tiếng Anh giao tiếp cho người đi làm tại Biên Hòa",
   "lang": "vi",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#f5f8f7",
   "theme_color": "#0f3d3e",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
   ]
 }
