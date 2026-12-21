@@ -1,2 +1,189 @@
-(()=>{"use strict";const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{notify("Không thể lưu dữ liệu trên thiết bị này.")}};let saved=get("ew_saved",[]),tasks=get("ew_tasks",{}),dark=get("ew_dark",false),lf="all",pf="all",timer;function notify(t){$("#toast").textContent=t;$("#toast").classList.add("show");clearTimeout(timer);timer=setTimeout(()=>$("#toast").classList.remove("show"),2200)}const libs=[["Vocabulary Encyclopedia","Bách khoa từ vựng","Từ, cụm từ, collocations và từ vựng theo nghề.","foundation","Aa"],["Grammar Encyclopedia","Bách khoa ngữ pháp","Cấu trúc, cách dùng, ví dụ song ngữ và lỗi thường gặp.","foundation","文"],["Pronunciation","Bách khoa phát âm","IPA, trọng âm, âm cuối, nối âm và ngữ điệu.","skills","♫"],["Everyday Communication","Giao tiếp đời sống","Chào hỏi, hỏi đáp, cảm ơn, xin lỗi và small talk.","foundation","☏"],["Business English","Tiếng Anh thương mại","Khách hàng, kinh doanh, đàm phán và báo cáo.","work","▣"],["Email & Writing","Email và kỹ năng viết","Email công việc, báo cáo, xác nhận và khiếu nại.","work","✉"],["Meetings & Presentations","Họp và thuyết trình","Điều phối họp, nêu ý kiến và trình bày kết quả.","work","▤"],["Career & Interview","Nghề nghiệp và phỏng vấn","CV, phỏng vấn, networking và phát triển nghề nghiệp.","work","↗"],["Industrial & Technical English","Tiếng Anh công nghiệp","Sản xuất, kỹ thuật, chất lượng, bảo trì và an toàn.","work","⚙"],["Customer Service","Chăm sóc khách hàng","Tiếp nhận yêu cầu, xử lý khiếu nại và hỗ trợ khách hàng.","work","♡"],["Listening Encyclopedia","Bách khoa kỹ năng nghe","Nghe từ, câu, hội thoại, dictation và shadowing.","skills","◖"],["Speaking Encyclopedia","Bách khoa kỹ năng nói","Phản xạ, mô tả công việc, giải thích và thuyết phục.","skills","◉"],["Business Etiquette & Culture","Văn hóa giao tiếp","Lịch sự, formal/informal và giao tiếp đa văn hóa.","work","♧"],["Idioms & Natural English","Thành ngữ và tiếng Anh tự nhiên","Idioms, phrasal verbs và cách nói tự nhiên.","foundation","✧"],["Learning Strategies","Phương pháp học","Spaced repetition, active listening và kế hoạch tự học.","skills","◎"]];const phrases=[["m1","meeting","MEETINGS","B1","Could you give me an update on the project?","Bạn có thể cập nhật tình hình dự án cho tôi không?","Cách hỏi lịch sự để xin thông tin tiến độ."],["m2","meeting","MEETINGS","B1","I see your point, but I have a slightly different view.","Tôi hiểu ý bạn, nhưng tôi có quan điểm hơi khác.","Dùng để phản biện nhẹ nhàng trong cuộc họp."],["e1","email","EMAIL","A2","Please find the updated report attached.","Vui lòng xem báo cáo cập nhật được đính kèm.","Câu phổ biến khi gửi file qua email."],["e2","email","EMAIL","B1","I would appreciate your feedback by Friday.","Tôi rất mong nhận được phản hồi của bạn trước thứ Sáu.","Lịch sự, rõ thời hạn và phù hợp môi trường chuyên nghiệp."],["f1","factory","FACTORY","A2–B1","The machine is currently under maintenance.","Máy hiện đang được bảo trì.","Câu cập nhật trạng thái thiết bị."],["f2","factory","FACTORY","B1","We have identified a quality issue in this batch.","Chúng tôi đã xác định được một vấn đề chất lượng trong lô hàng này.","Mẫu câu báo cáo lỗi QC/QA."],["f3","factory","FACTORY","B1","Please record the defect and inform the supervisor.","Vui lòng ghi nhận lỗi và thông báo cho giám sát viên.","Hướng dẫn xử lý vấn đề tại chuyền."],["i1","interview","INTERVIEW","A2","I have three years of experience in quality control.","Tôi có ba năm kinh nghiệm trong lĩnh vực kiểm soát chất lượng.","Nêu kinh nghiệm cụ thể liên quan vị trí ứng tuyển."],["m3","meeting","MEETINGS","B2","Could we revisit this point after reviewing the data?","Chúng ta có thể xem lại điểm này sau khi rà soát dữ liệu không?","Tạm hoãn quyết định một cách chuyên nghiệp."],["e3","email","EMAIL","B1","Thank you for bringing this to my attention.","Cảm ơn bạn đã lưu ý cho tôi về vấn đề này.","Phản hồi lịch sự khi ai đó báo lỗi hoặc rủi ro."]];const names={meeting:"Họp",email:"Email",factory:"Nhà máy",interview:"Phỏng vấn"};function renderLib(){let q=$("#search").value.toLowerCase().trim(),arr=libs.filter(x=>(lf==="all"||x[3]===lf)&&(!q||x.join(" ").toLowerCase().includes(q)));$("#libraryGrid").innerHTML=arr.map((x,i)=>`<article class="lib"><b class="lib-icon" style="background:${["#edf3ff","#f1edff","#e8f8f5","#fff4e9"][i%4]};color:${["#3978ef","#8569db","#159c9b","#db8a42"][i%4]}">${x[4]}</b><div><small>LIBRARY ${String(libs.indexOf(x)+1).padStart(2,"0")} · ${x[3].toUpperCase()}</small><h3>${x[0]}</h3><p>${x[1]} · ${x[2]}</p><a href="#phrases">Khám phá nội dung →</a></div></article>`).join("");$("#empty").hidden=arr.length>0}function renderPhrases(){let arr=phrases.filter(x=>pf==="all"||x[1]===pf);$("#phraseGrid").innerHTML=arr.map(x=>`<article class="phrase"><div class="phrase-top"><span>${x[2]}</span><span>${x[3]}</span></div><h3>${x[4]}</h3><p>${x[5]}</p><small>${x[6]}</small><p><button data-speak="${x[0]}">▶ Nghe câu</button><button class="${saved.some(s=>s[0]===x[0])?"saved":""}" data-save="${x[0]}">${saved.some(s=>s[0]===x[0])?"★ Đã lưu":"☆ Lưu câu"}</button></p></article>`).join("")}function renderSaved(){$("#savedCount").textContent=saved.length;$("#saved").innerHTML=saved.length?saved.map(x=>`<div class="saved-item"><b>${x[4]}</b><p>${x[5]}</p><button data-remove="${x[0]}">Xóa câu này</button></div>`).join(""):'<p class="muted">Chưa có câu nào. Nhấn “Lưu câu” ở các thẻ mẫu câu để thêm vào đây.</p>'}function speak(t){if(!("speechSynthesis"in window)){notify("Trình duyệt chưa hỗ trợ đọc văn bản.");return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=.88;speechSynthesis.speak(u)}function progress(){let n=Object.values(tasks).filter(Boolean).length;$("#done").textContent=n;$("#studyBar").style.width=n*20+"%";$("#heroCount").textContent=n+"/5";$("#heroBar").style.width=n*20+"%";$$("[data-task]").forEach(x=>x.checked=!!tasks[x.dataset.task])}$("#search").addEventListener("input",renderLib);$("#filters").addEventListener("click",e=>{let b=e.target.closest("[data-filter]");if(!b)return;lf=b.dataset.filter;$$("[data-filter]",$("#filters")).forEach(x=>x.classList.toggle("active",x===b));renderLib()});$("#phraseFilters").addEventListener("click",e=>{let b=e.target.closest("[data-filter]");if(!b)return;pf=b.dataset.filter;$$("[data-filter]",$("#phraseFilters")).forEach(x=>x.classList.toggle("active",x===b));renderPhrases()});$("#phraseGrid").addEventListener("click",e=>{let s=e.target.closest("[data-speak]"),b=e.target.closest("[data-save]");if(s){let x=phrases.find(p=>p[0]===s.dataset.speak);speak(x[4])}if(b){let x=phrases.find(p=>p[0]===b.dataset.save);saved.some(p=>p[0]===x[0])?saved=saved.filter(p=>p[0]!==x[0]):saved.push(x);set("ew_saved",saved);renderPhrases();renderSaved();notify("Đã cập nhật câu đã lưu.")}});$("#saved").addEventListener("click",e=>{let b=e.target.closest("[data-remove]");if(!b)return;saved=saved.filter(x=>x[0]!==b.dataset.remove);set("ew_saved",saved);renderSaved();renderPhrases()});$("#clear").addEventListener("click",()=>{if(saved.length&&confirm("Xóa toàn bộ câu đã lưu?")){saved=[];set("ew_saved",saved);renderSaved();renderPhrases()}});$("#tasks").addEventListener("change",e=>{if(!e.target.matches("[data-task]"))return;tasks[e.target.dataset.task]=e.target.checked;set("ew_tasks",tasks);progress()});$("#theme").addEventListener("click",()=>{dark=!dark;document.body.classList.toggle("dark",dark);set("ew_dark",dark)});$("#menu").addEventListener("click",()=>$("#nav").classList.toggle("open"));$("#nav").addEventListener("click",e=>{if(e.target.closest("a"))$("#nav").classList.remove("open")});$("#year").textContent=new Date().getFullYear();document.body.classList.toggle("dark",dark);
-const qs=[["What does “meet a deadline” mean?",["Hoàn thành đúng hạn","Trì hoãn cuộc họp","Đặt lịch hẹn"],0,"“Meet a deadline” nghĩa là hoàn thành công việc trước hoặc đúng thời hạn đã thống nhất."],["Which sentence politely asks for an update?",["Give me the report now.","Could you give me an update?","You must tell me."],1,"“Could you…?” là cấu trúc yêu cầu lịch sự trong môi trường công việc."],["“The machine is under maintenance” means…",["Máy đang chạy hết công suất.","Máy đang được bảo trì.","Máy đã được thay mới."],1,"“Under maintenance” mô tả thiết bị đang trong quá trình bảo trì."],["Choose a formal email closing.",["See ya!","Best regards,","Bye bye!!!"],1,"“Best regards” là lời kết lịch sự, chuyên nghiệp trong email."],["Best response to “Could you clarify this point?”",["Certainly. Let me explain.","No, never.","I don't care."],0,"Câu trả lời thể hiện thái độ hợp tác và sẵn sàng làm rõ."],["“We identified a defect” means…",["Chúng tôi đã giao hàng.","Chúng tôi đã xác định một lỗi.","Chúng tôi đã tuyển nhân viên."],1,"“Identify a defect” là xác định/nhận diện một lỗi sản phẩm hoặc quy trình."],["Which phrase is useful in an interview?",["I have experience in…","Whatever you want.","Not my problem."],0,"Cấu trúc giúp giới thiệu kinh nghiệm liên quan đến vị trí ứng tuyển."],["Choose a polite disagreement.",["You're totally wrong.","I see your point, but…","That's stupid."],1,"Công nhận quan điểm trước khi nêu ý kiến khác là cách phản biện chuyên nghiệp."]];let qi=0,score=0,answered=false,completed=false;function question(){answered=false;completed=false;let q=qs[qi];$("#counter").textContent=`QUESTION ${qi+1} / 8`;$("#quizBar").style.width=(qi+1)/8*100+"%";$("#next").disabled=true;$("#next").textContent=qi===7?"Xem kết quả →":"Câu tiếp theo →";$("#question").innerHTML=`<div class="q-type">QUESTION ${qi+1}</div><h3>${q[0]}</h3><div class="answers">${q[1].map((x,i)=>`<button class="answer" data-answer="${i}">${String.fromCharCode(65+i)}. ${x}</button>`).join("")}</div><div id="feedback"></div>`}$("#question").addEventListener("click",e=>{let b=e.target.closest("[data-answer]");if(!b||answered)return;answered=true;let q=qs[qi],n=+b.dataset.answer;if(n===q[2])score++;$$("[data-answer]").forEach((x,i)=>{x.disabled=true;if(i===q[2])x.classList.add("correct");else if(i===n)x.classList.add("wrong")});$("#feedback").innerHTML=`<div class="feedback"><b>${n===q[2]?"✓ Chính xác!":"Chưa chính xác."}</b> ${q[3]}</div>`;$("#next").disabled=false});function result(){completed=true;let pct=Math.round(score/8*100);$("#counter").textContent="COMPLETED";$("#quizBar").style.width="100%";$("#question").innerHTML=`<div style="text-align:center;padding:22px"><b style="font:800 44px Manrope;color:#3e7bfa">${score}/8</b><h3>${pct>=75?"Làm tốt lắm!":"Tiếp tục luyện tập nhé!"}</h3><p class="muted">Bạn trả lời đúng ${pct}% số câu. Hãy xem lại giải thích và thử lại.</p></div>`;$("#next").textContent="Làm lại bài kiểm tra";tasks.quiz=true;set("ew_tasks",tasks);progress()}$("#next").addEventListener("click",()=>{if(completed){qi=0;score=0;question();return}if(qi===7&&answered){result();return}if(!answered)return;qi++;question()});$("#restart").addEventListener("click",()=>{qi=0;score=0;question()});renderLib();renderPhrases();renderSaved();progress();question()})();
+/* Chức năng tương tác. Mỗi khối tự thoát nếu trang không có phần tử tương ứng. */
+(function () {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const R = window.Render;
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const normalize = v => String(v || '').toLocaleLowerCase('vi').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+  const STORE = { tasks: 'tagbh_tasks_v1', saved: 'tagbh_saved_v1' };
+  const read = (k, fb) => { try { return JSON.parse(localStorage.getItem(k)) ?? fb; } catch (e) { return fb; } };
+  const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+  const savedItems = () => { const i = read(STORE.saved, []); return Array.isArray(i) ? i : []; };
+  const json = id => { const el = $(id); return el ? JSON.parse(el.textContent) : null; };
+
+  function speak(text) {
+    if (!('speechSynthesis' in window)) { alert('Thiết bị/trình duyệt chưa hỗ trợ đọc văn bản (Speech Synthesis).'); return; }
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.88;
+    const voices = window.speechSynthesis.getVoices();
+    const voice = voices.find(v => /^en-US/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
+    if (voice) u.voice = voice;
+    window.speechSynthesis.speak(u);
+  }
+
+  function renderSaved() {
+    const items = savedItems();
+    document.querySelectorAll('[data-save]').forEach(b => {
+      const yes = items.some(x => x.text === b.dataset.save);
+      b.classList.toggle('saved', yes); b.textContent = yes ? '✓ Đã lưu' : '☆ Lưu câu';
+    });
+    const box = $('saved-list');
+    if (box) box.innerHTML = items.length ? items.map(x => `<div class="saved-item"><strong>${esc(x.text)}</strong><br><span>${esc(x.meaning)}</span><br><button class="sound" type="button" data-speak="${esc(x.text)}">🔊 Nghe</button></div>`).join('') : '<p class="small-muted">Bạn chưa lưu câu nào.</p>';
+  }
+
+  const q = $('q');
+  document.addEventListener('click', e => {
+    const sound = e.target.closest('[data-speak]');
+    if (sound) { speak(sound.dataset.speak); return; }
+    const copy = e.target.closest('[data-copy]');
+    if (copy) {
+      if (navigator.clipboard?.writeText) navigator.clipboard.writeText(copy.dataset.copy).then(() => { copy.textContent = 'Đã sao chép'; }).catch(() => { copy.textContent = 'Không sao chép được'; });
+      return;
+    }
+    const s = e.target.closest('[data-search]');
+    if (s && q) { q.value = s.dataset.search; q.dispatchEvent(new Event('input')); q.focus(); window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+    const save = e.target.closest('[data-save]');
+    if (save) {
+      let items = savedItems(); const key = save.dataset.save;
+      items = items.some(x => x.text === key) ? items.filter(x => x.text !== key) : items.concat({ text: key, meaning: save.dataset.meaning });
+      write(STORE.saved, items); renderSaved();
+    }
+  });
+  renderSaved();
+  $('clear-saved')?.addEventListener('click', () => { write(STORE.saved, []); renderSaved(); });
+
+  // Tiến độ học
+  const checks = [...document.querySelectorAll('[data-task]')];
+  if (checks.length && $('progress-fill')) {
+    const st = read(STORE.tasks, {}); const tasks = st && typeof st === 'object' && !Array.isArray(st) ? st : {};
+    const update = () => {
+      let done = 0; checks.forEach(c => { c.checked = !!tasks[c.dataset.task]; if (c.checked) done++; });
+      const pct = Math.round(done / checks.length * 100);
+      $('progress-fill').style.width = pct + '%';
+      $('progress-label').textContent = `${done}/${checks.length} hoạt động hoàn thành · ${pct}%`;
+    };
+    checks.forEach(c => c.addEventListener('change', () => { tasks[c.dataset.task] = c.checked; write(STORE.tasks, tasks); update(); }));
+    update();
+  }
+
+  // Mục đang xem luôn hiện trong thanh menu cuộn ngang trên điện thoại
+  const cur = document.querySelector('aside [aria-current]');
+  if (cur && cur.parentElement.scrollWidth > cur.parentElement.clientWidth) cur.parentElement.scrollLeft = cur.offsetLeft - 16;
+
+  // Tra cứu: lọc nội dung trang hiện tại (như cũ) và tìm trên toàn website
+  if (q && $('none')) {
+    let index = null, loading = null;
+    const results = $('site-results');
+    const load = () => loading || (loading = fetch('/search-index.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => { index = d; }).catch(() => { index = []; loading = null; }));
+    const apply = () => {
+      const raw = q.value.trim(), needle = normalize(raw);
+      let matches = 0;
+      document.querySelectorAll('.f').forEach(el => {
+        const hit = !needle || normalize(el.textContent).includes(needle);
+        el.classList.toggle('hide', !hit);
+        if (hit && !el.querySelector('.f')) matches++;
+      });
+      document.querySelectorAll('dt.f').forEach(dt => {
+        const dd = dt.nextElementSibling;
+        if (dd && dd.tagName === 'DD') {
+          const hit = !needle || normalize(dt.textContent + ' ' + dd.textContent).includes(needle);
+          dt.classList.toggle('hide', !hit); dd.classList.toggle('hide', !hit);
+        }
+      });
+      const found = needle.length > 1 && index ? index.filter(p => normalize(p.t + ' ' + p.x).includes(needle)) : [];
+      results.hidden = !found.length;
+      results.innerHTML = found.length ? `<strong>Trên toàn website: ${found.length} trang${found.length > 8 ? ' (hiện 8 trang đầu)' : ''}</strong><ul>${found.slice(0, 8).map(p => `<li><a href="${esc(p.u)}">${esc(p.t)}</a></li>`).join('')}</ul>` : '';
+      $('none').style.display = needle && matches === 0 && !found.length && index ? 'block' : 'none';
+    };
+    q.addEventListener('input', () => { apply(); if (!index) load().then(apply); });
+  }
+
+  // Quiz
+  const quiz = json('quiz-data');
+  if (quiz && $('quiz-options')) {
+    let qi = 0, score = 0, answered = false, finished = false;
+    const question = $('quiz-question'), options = $('quiz-options'), feedback = $('quiz-feedback'), next = $('quiz-next'), progress = $('quiz-progress');
+    const show = () => {
+      const x = quiz[qi]; answered = false; progress.textContent = `Câu ${qi + 1} / ${quiz.length}`;
+      question.textContent = x.q; feedback.textContent = ''; next.disabled = true;
+      next.textContent = qi === quiz.length - 1 ? 'Xem kết quả / Results' : 'Câu tiếp theo / Next';
+      options.innerHTML = x.o.map((v, i) => `<button type="button" class="quiz-option" data-answer="${i}">${esc(v)}</button>`).join('');
+    };
+    options.addEventListener('click', e => {
+      const b = e.target.closest('[data-answer]'); if (!b || answered) return; answered = true;
+      const x = quiz[qi], a = Number(b.dataset.answer);
+      options.querySelectorAll('button').forEach((el, i) => { el.disabled = true; if (i === x.a) el.classList.add('correct'); else if (i === a) el.classList.add('wrong'); });
+      if (a === x.a) score++;
+      feedback.textContent = (a === x.a ? 'Chính xác! ' : 'Chưa chính xác. ') + x.why; next.disabled = false;
+    });
+    next.addEventListener('click', () => {
+      if (finished) { finished = false; qi = 0; score = 0; show(); return; }
+      if (qi < quiz.length - 1) { qi++; show(); return; }
+      finished = true; question.textContent = `Bạn đạt ${score}/${quiz.length} điểm.`; progress.textContent = 'Hoàn thành / Completed';
+      options.innerHTML = ''; feedback.textContent = score >= 4 ? 'Rất tốt! Hãy tiếp tục luyện tập.' : 'Hãy ôn lại các mẫu câu rồi thử lại nhé.';
+      next.textContent = 'Làm lại / Try again';
+    });
+    show();
+  }
+
+  // Vị trí công việc (danh sách đã được prerender)
+  const DATA = json('role-data');
+  if (DATA && $('role-list')) {
+    const list = $('role-list'), detail = $('role-detail'), search = $('role-search'), group = $('role-group');
+    let active = 0;
+    const show = i => {
+      if (!DATA[i]) return; active = i;
+      list.querySelectorAll('[data-role]').forEach(b => b.setAttribute('aria-pressed', Number(b.dataset.role) === i ? 'true' : 'false'));
+      detail.innerHTML = R.role(DATA[i], { h: 4, title: true });
+    };
+    const render = () => {
+      const t = search.value.trim().toLocaleLowerCase('vi'), g = group.value;
+      const found = DATA.map((x, i) => ({ x, i })).filter(({ x }) => (!g || x[0] === g) && (!t || x.join(' ').toLocaleLowerCase('vi').includes(t)));
+      list.innerHTML = found.length ? found.map(({ x, i }) => `<a href="/${R.roleSlug(x)}" class="role-choice" data-role="${i}" aria-pressed="${i === active}"><strong>${esc(x[1])}</strong><small>${esc(x[0])}</small></a>`).join('') : '<p>Không tìm thấy vị trí. Hãy thử từ khóa khác.</p>';
+      if (found.length) show(found.some(z => z.i === active) ? active : found[0].i);
+    };
+    list.addEventListener('click', e => {
+      const b = e.target.closest('[data-role]');
+      if (b && !(e.ctrlKey || e.metaKey || e.shiftKey)) { e.preventDefault(); show(Number(b.dataset.role)); }
+    });
+    search.addEventListener('input', render); group.addEventListener('change', render);
+  }
+
+  // Thư viện công nghiệp
+  const irList = $('ir-list');
+  if (irList) {
+    const detail = $('ir-detail'), search = $('ir-search'), domain = $('ir-domain'), count = $('ir-count');
+    let lessons = [], activeIndex = 0;
+    const fail = () => {
+      count.textContent = 'Chưa tải được dữ liệu bài học.';
+      const p = document.createElement('div'); p.className = 'ir-load-error';
+      p.innerHTML = '<p>Chưa thể tải dữ liệu thư viện. Hãy kiểm tra kết nối và thử lại.</p><button type="button">Tải lại thư viện</button>';
+      p.querySelector('button').addEventListener('click', () => location.reload());
+      irList.prepend(p);
+    };
+    const select = i => {
+      if (!lessons[i]) return; activeIndex = i;
+      irList.querySelectorAll('.ir-topic').forEach(b => b.setAttribute('aria-pressed', Number(b.dataset.i) === i ? 'true' : 'false'));
+      detail.innerHTML = R.lesson(lessons[i], { h: 4, title: true });
+    };
+    const searchText = it => [it.title, it.domain, it.language_level, it.level, it.source_note, ...(it.elements || []).flatMap(e => [e.title, e.content_vi, e.note_vi, e.question_en, e.answer, ...(e.items || []).flatMap(v => Object.values(v)), ...(e.checklist_vi || [])])].filter(Boolean).join(' ');
+    const render = () => {
+      const t = normalize(search.value.trim()), d = domain.value;
+      const found = lessons.map((x, i) => ({ x, i })).filter(({ x }) => (!d || x.domain === d) && (!t || normalize(searchText(x)).includes(t)));
+      count.textContent = `${found.length} / ${lessons.length} chuyên mục`;
+      irList.innerHTML = found.map(({ x, i }) => `<a href="/cn-${R.slug(x.title)}" class="ir-topic" data-i="${i}" aria-pressed="${i === activeIndex}"><small>${esc(x.domain)}</small><strong>${esc(x.title)}</strong><span class="ir-draft">Bản thảo · chờ thẩm định</span></a>`).join('') || '<p>Không tìm thấy chủ đề phù hợp.</p>';
+      if (found.length) { if (!found.some(z => z.i === activeIndex)) select(found[0].i); }
+      else { activeIndex = -1; detail.innerHTML = '<h3>Không tìm thấy chuyên mục</h3><p>Thử từ khóa khác hoặc chọn lại nhóm chuyên môn.</p>'; }
+    };
+    fetch('/industrial_lessons.json').then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(d => {
+      lessons = (Array.isArray(d) ? d : []).filter(x => x && typeof x.title === 'string' && Array.isArray(x.elements));
+      if (!lessons.length) return fail();
+      irList.addEventListener('click', e => {
+        const b = e.target.closest('[data-i]');
+        if (b && !(e.ctrlKey || e.metaKey || e.shiftKey)) { e.preventDefault(); select(Number(b.dataset.i)); }
+      });
+      search.addEventListener('input', render); domain.addEventListener('change', render);
+      if (search.value || domain.value) render();
+    }).catch(err => { console.warn('Industrial lessons could not be loaded:', err); fail(); });
+  }
+})();

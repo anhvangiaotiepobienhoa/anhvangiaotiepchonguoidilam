@@ -3,16 +3,34 @@
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.google.com; connect-src 'self' https://cloudflareinsights.com; base-uri 'self'; form-action 'none'; object-src 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; frame-src https://www.google.com https://www.googletagmanager.com; connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'self'; form-action 'none'; object-src 'none'
 
-/index.html
-  Cache-Control: public, max-age=0, must-revalidate
+/*.md
+  X-Robots-Tag: noindex
 
-/
-  Cache-Control: public, max-age=0, must-revalidate
+/*.mjs
+  X-Robots-Tag: noindex
+
+/*.sql
+  X-Robots-Tag: noindex
+
+/*.tpl
+  X-Robots-Tag: noindex
+
+/seo.config.json
+  X-Robots-Tag: noindex
+
+/data.json
+  X-Robots-Tag: noindex
+
+/build-manifest.json
+  X-Robots-Tag: noindex
+
+/search-index.json
+  X-Robots-Tag: noindex
 
 /industrial_lessons.json
-  Cache-Control: public, max-age=3600, must-revalidate
+  X-Robots-Tag: noindex
 
 /*.webp
   Cache-Control: public, max-age=604800
@@ -22,12 +40,3 @@
 
 /*.svg
   Cache-Control: public, max-age=604800
-
-/sitemap.xml
-  Content-Type: application/xml; charset=utf-8
-
-/robots.txt
-  Content-Type: text/plain; charset=utf-8
-
-/dev-docs/*
-  X-Robots-Tag: noindex, nofollow

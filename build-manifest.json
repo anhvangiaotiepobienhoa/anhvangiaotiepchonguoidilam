@@ -1,0 +1,782 @@
+{
+ "index.html": {
+  "hash": "c32ab3fc2830",
+  "lastmod": "2026-12-21"
+ },
+ "khoa-hoc-tieng-anh-giao-tiep-cho-nguoi-di-lam.html": {
+  "hash": "db1e922e8e1c",
+  "lastmod": "2026-12-21"
+ },
+ "lo-trinh.html": {
+  "hash": "511e38794151",
+  "lastmod": "2026-12-21"
+ },
+ "ky-nang.html": {
+  "hash": "6e1b32d4fab6",
+  "lastmod": "2026-12-21"
+ },
+ "ngu-phap-tu-vung.html": {
+  "hash": "16c30475d36a",
+  "lastmod": "2026-12-21"
+ },
+ "tieng-anh-cong-so.html": {
+  "hash": "733e76d7f818",
+  "lastmod": "2026-12-21"
+ },
+ "phat-am.html": {
+  "hash": "02b2f4efbc07",
+  "lastmod": "2026-12-21"
+ },
+ "phuong-phap.html": {
+  "hash": "5b5874ef591f",
+  "lastmod": "2026-12-21"
+ },
+ "nganh-nghe.html": {
+  "hash": "a9b518d9ad64",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-cong-viec.html": {
+  "hash": "f45ae2145f3d",
+  "lastmod": "2026-12-21"
+ },
+ "bai-hoc-chuyen-sau.html": {
+  "hash": "5606a7de9f5a",
+  "lastmod": "2026-12-21"
+ },
+ "doi-song.html": {
+  "hash": "9e3e0c62f1e1",
+  "lastmod": "2026-12-21"
+ },
+ "thuat-ngu.html": {
+  "hash": "69307b844d1b",
+  "lastmod": "2026-12-21"
+ },
+ "hoi-dap.html": {
+  "hash": "42445f527f44",
+  "lastmod": "2026-12-21"
+ },
+ "encyclopedia.html": {
+  "hash": "29d88c2e9c8c",
+  "lastmod": "2026-12-21"
+ },
+ "knowledge-explorer.html": {
+  "hash": "ac3ea1546ea3",
+  "lastmod": "2026-12-21"
+ },
+ "learning-hub.html": {
+  "hash": "1a0277ec8296",
+  "lastmod": "2026-12-21"
+ },
+ "phrase-bank.html": {
+  "hash": "ace59db5453e",
+  "lastmod": "2026-12-21"
+ },
+ "practice-center.html": {
+  "hash": "c044c6416dd7",
+  "lastmod": "2026-12-21"
+ },
+ "tieng-anh-cong-nghiep.html": {
+  "hash": "5790580a1b47",
+  "lastmod": "2026-12-21"
+ },
+ "lien-he.html": {
+  "hash": "49475ef409bf",
+  "lastmod": "2026-12-21"
+ },
+ "tieng-anh-san-xuat.html": {
+  "hash": "a117238e2ac0",
+  "lastmod": "2026-12-21"
+ },
+ "tieng-anh-qc-qa.html": {
+  "hash": "5fbb2bbd352f",
+  "lastmod": "2026-12-21"
+ },
+ "tieng-anh-bao-tri-ky-thuat.html": {
+  "hash": "76f90e6c4007",
+  "lastmod": "2026-12-21"
+ },
+ "tieng-anh-kho-van-logistics.html": {
+  "hash": "98c9662d00db",
+  "lastmod": "2026-12-21"
+ },
+ "tieng-anh-xuat-nhap-khau.html": {
+  "hash": "dc038088cd0b",
+  "lastmod": "2026-12-21"
+ },
+ "tieng-anh-ke-toan-tai-chinh.html": {
+  "hash": "6b9fbf8d81f4",
+  "lastmod": "2026-12-21"
+ },
+ "tieng-anh-nhan-su.html": {
+  "hash": "ce5432c8965d",
+  "lastmod": "2026-12-21"
+ },
+ "tieng-anh-kinh-doanh-ban-hang.html": {
+  "hash": "35ae2864b855",
+  "lastmod": "2026-12-21"
+ },
+ "tieng-anh-it-cong-nghe.html": {
+  "hash": "f88a7acddbb7",
+  "lastmod": "2026-12-21"
+ },
+ "tieng-anh-giao-tiep-cong-so.html": {
+  "hash": "0e482ad1e2b4",
+  "lastmod": "2026-12-21"
+ },
+ "cong-so-hop.html": {
+  "hash": "02d98b726b9f",
+  "lastmod": "2026-12-21"
+ },
+ "cong-so-email.html": {
+  "hash": "85c9ffcf5b61",
+  "lastmod": "2026-12-21"
+ },
+ "cong-so-dien-thoai-va-video-call.html": {
+  "hash": "6caa79749267",
+  "lastmod": "2026-12-21"
+ },
+ "cong-so-thuyet-trinh.html": {
+  "hash": "a16c868ca404",
+  "lastmod": "2026-12-21"
+ },
+ "cong-so-phong-van.html": {
+  "hash": "d371b38cae6d",
+  "lastmod": "2026-12-21"
+ },
+ "cong-so-giao-luu-xa-giao.html": {
+  "hash": "fe45aa011124",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-cong-nghe-thong-tin.html": {
+  "hash": "305a00033d86",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-y-te.html": {
+  "hash": "29aa517aed6a",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-giao-duc.html": {
+  "hash": "050e720bfc23",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-ngan-hang-tai-chinh.html": {
+  "hash": "71691cb3bfd5",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-ke-toan.html": {
+  "hash": "5e88eb3c875d",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-marketing-ban-hang.html": {
+  "hash": "f7596cc8aa64",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-nha-hang-khach-san.html": {
+  "hash": "9226f8a03026",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-du-lich-huong-dan-vien.html": {
+  "hash": "aa9e0e07dcf6",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-xay-dung-ky-thuat.html": {
+  "hash": "3f8e64b917fa",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-san-xuat-nha-may.html": {
+  "hash": "8de736b8f3f9",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-logistics-xuat-nhap-khau.html": {
+  "hash": "54b439a86a60",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-nhan-su.html": {
+  "hash": "3f7069f38a31",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-phap-ly.html": {
+  "hash": "15dc25b52430",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-cham-soc-khach-hang-ban-le.html": {
+  "hash": "4adfc60fb641",
+  "lastmod": "2026-12-21"
+ },
+ "mau-cau-hang-khong.html": {
+  "hash": "8417e2b3bff5",
+  "lastmod": "2026-12-21"
+ },
+ "giao-tiep-san-bay-du-lich.html": {
+  "hash": "eee4c708dfb3",
+  "lastmod": "2026-12-21"
+ },
+ "giao-tiep-mua-sam.html": {
+  "hash": "c99773f4b4e3",
+  "lastmod": "2026-12-21"
+ },
+ "giao-tiep-an-uong.html": {
+  "hash": "b4cb1c05feff",
+  "lastmod": "2026-12-21"
+ },
+ "giao-tiep-kham-benh-nha-thuoc.html": {
+  "hash": "3266ff916452",
+  "lastmod": "2026-12-21"
+ },
+ "giao-tiep-hoi-duong-giao-thong.html": {
+  "hash": "db0d472fb5e3",
+  "lastmod": "2026-12-21"
+ },
+ "giao-tiep-thue-nha.html": {
+  "hash": "56ebd972bd42",
+  "lastmod": "2026-12-21"
+ },
+ "giao-tiep-ket-ban-gia-dinh.html": {
+  "hash": "363f5e31e374",
+  "lastmod": "2026-12-21"
+ },
+ "giao-tiep-cong-nghe-hang-ngay.html": {
+  "hash": "d4efcb8f5bb7",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-production-operator.html": {
+  "hash": "988de9adff88",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-production-supervisor.html": {
+  "hash": "52daf3b6bdae",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-qc-inspector.html": {
+  "hash": "f6fcf03030a9",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-qa-engineer.html": {
+  "hash": "9bf9ae3f0bc4",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-maintenance-technician.html": {
+  "hash": "77b984c942a5",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-process-engineer.html": {
+  "hash": "7ed44ffa0ef7",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-warehouse-staff.html": {
+  "hash": "51e870abf149",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-logistics-coordinator.html": {
+  "hash": "1cecdd5f6fc6",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-import-export-staff.html": {
+  "hash": "3b49d99ce5dd",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-accountant.html": {
+  "hash": "701e2ce584d6",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-financial-analyst.html": {
+  "hash": "fb0dc81a5bc1",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-hr-officer.html": {
+  "hash": "4c9277843439",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-recruiter.html": {
+  "hash": "a5c45d5d8c59",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-sales-executive.html": {
+  "hash": "670b1e23d924",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-marketing-specialist.html": {
+  "hash": "481e799259aa",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-it-support.html": {
+  "hash": "bce4acb1cc7c",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-software-developer.html": {
+  "hash": "8ee35fc82397",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-administrative-assistant.html": {
+  "hash": "2ed7c429d605",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-customer-service-agent.html": {
+  "hash": "86d90a892892",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-hotel-front-desk.html": {
+  "hash": "923191185ac5",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-teacher.html": {
+  "hash": "699a60406143",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-healthcare-receptionist.html": {
+  "hash": "2a90980b6f69",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-site-engineer.html": {
+  "hash": "a06728b93b33",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-team-leader.html": {
+  "hash": "7b5d60888f7d",
+  "lastmod": "2026-12-21"
+ },
+ "vi-tri-department-manager.html": {
+  "hash": "e736373c75f3",
+  "lastmod": "2026-12-21"
+ },
+ "nhom-quan-ly-san-xuat-dieu-do.html": {
+  "hash": "544a08bec75b",
+  "lastmod": "2026-12-21"
+ },
+ "nhom-quy-trinh-van-hanh-nha-may.html": {
+  "hash": "9017236233f7",
+  "lastmod": "2026-12-21"
+ },
+ "nhom-chat-luong-kiem-soat.html": {
+  "hash": "c1a2c0ff3c39",
+  "lastmod": "2026-12-21"
+ },
+ "nhom-may-moc-thiet-bi.html": {
+  "hash": "6e838a1f5851",
+  "lastmod": "2026-12-21"
+ },
+ "nhom-bao-tri-sua-chua.html": {
+  "hash": "0399c0b24ab3",
+  "lastmod": "2026-12-21"
+ },
+ "nhom-an-toan-moi-truong.html": {
+  "hash": "f6fe68b68288",
+  "lastmod": "2026-12-21"
+ },
+ "nhom-kho-van-chuoi-cung-ung.html": {
+  "hash": "c9d0d06f871d",
+  "lastmod": "2026-12-21"
+ },
+ "nhom-ky-thuat-cai-tien.html": {
+  "hash": "d3a1dcc50d28",
+  "lastmod": "2026-12-21"
+ },
+ "nhom-nhan-su-giao-tiep-ca.html": {
+  "hash": "bc9cc0508f5e",
+  "lastmod": "2026-12-21"
+ },
+ "nhom-bao-cao-tai-lieu-nha-may.html": {
+  "hash": "c0b06f9eadeb",
+  "lastmod": "2026-12-21"
+ },
+ "cn-production-planning.html": {
+  "hash": "1fc90e7ed1b5",
+  "lastmod": "2026-12-21"
+ },
+ "cn-production-scheduling.html": {
+  "hash": "17eb8e6da8ea",
+  "lastmod": "2026-12-21"
+ },
+ "cn-daily-production-meeting.html": {
+  "hash": "4460276872e3",
+  "lastmod": "2026-12-21"
+ },
+ "cn-production-target.html": {
+  "hash": "7cbe467fcd07",
+  "lastmod": "2026-12-21"
+ },
+ "cn-production-output.html": {
+  "hash": "2e4689895c6d",
+  "lastmod": "2026-12-21"
+ },
+ "cn-work-in-progress-wip.html": {
+  "hash": "2c260a94c886",
+  "lastmod": "2026-12-21"
+ },
+ "cn-capacity-planning.html": {
+  "hash": "d94a105827f0",
+  "lastmod": "2026-12-21"
+ },
+ "cn-line-balancing.html": {
+  "hash": "1247b84484f4",
+  "lastmod": "2026-12-21"
+ },
+ "cn-shift-handover.html": {
+  "hash": "a2af9cd996a4",
+  "lastmod": "2026-12-21"
+ },
+ "cn-production-reporting.html": {
+  "hash": "6e52693aec46",
+  "lastmod": "2026-12-21"
+ },
+ "cn-standard-operating-procedures-sop.html": {
+  "hash": "f26e610d0a9b",
+  "lastmod": "2026-12-21"
+ },
+ "cn-work-instructions.html": {
+  "hash": "39740f106693",
+  "lastmod": "2026-12-21"
+ },
+ "cn-process-flow.html": {
+  "hash": "db6d87b2e921",
+  "lastmod": "2026-12-21"
+ },
+ "cn-start-up-procedure.html": {
+  "hash": "1442842607c2",
+  "lastmod": "2026-12-21"
+ },
+ "cn-shutdown-procedure.html": {
+  "hash": "17b06dd957c8",
+  "lastmod": "2026-12-21"
+ },
+ "cn-changeover-process.html": {
+  "hash": "2f2a257647e6",
+  "lastmod": "2026-12-21"
+ },
+ "cn-batch-processing.html": {
+  "hash": "57314b4b55ef",
+  "lastmod": "2026-12-21"
+ },
+ "cn-assembly-operations.html": {
+  "hash": "2bfe053f31f0",
+  "lastmod": "2026-12-21"
+ },
+ "cn-packaging-operations.html": {
+  "hash": "625a04980586",
+  "lastmod": "2026-12-21"
+ },
+ "cn-traceability-workflow.html": {
+  "hash": "8c9f3aec6724",
+  "lastmod": "2026-12-21"
+ },
+ "cn-quality-inspection.html": {
+  "hash": "a95f360fc16c",
+  "lastmod": "2026-12-21"
+ },
+ "cn-incoming-quality-control-iqc.html": {
+  "hash": "ae7dfeb940ab",
+  "lastmod": "2026-12-21"
+ },
+ "cn-in-process-quality-control-ipqc.html": {
+  "hash": "ac289f95414b",
+  "lastmod": "2026-12-21"
+ },
+ "cn-outgoing-quality-control-oqc.html": {
+  "hash": "65953188f224",
+  "lastmod": "2026-12-21"
+ },
+ "cn-non-conforming-products.html": {
+  "hash": "007312e7e582",
+  "lastmod": "2026-12-21"
+ },
+ "cn-defect-classification.html": {
+  "hash": "68a6ac68d507",
+  "lastmod": "2026-12-21"
+ },
+ "cn-root-cause-analysis.html": {
+  "hash": "b958b581a002",
+  "lastmod": "2026-12-21"
+ },
+ "cn-corrective-and-preventive-action-capa.html": {
+  "hash": "bf489467d8dc",
+  "lastmod": "2026-12-21"
+ },
+ "cn-customer-complaints.html": {
+  "hash": "30501b590c6d",
+  "lastmod": "2026-12-21"
+ },
+ "cn-quality-audit.html": {
+  "hash": "abbe2348b326",
+  "lastmod": "2026-12-21"
+ },
+ "cn-machine-components.html": {
+  "hash": "521c6b5ccfbf",
+  "lastmod": "2026-12-21"
+ },
+ "cn-equipment-operation.html": {
+  "hash": "c0b632bc9325",
+  "lastmod": "2026-12-21"
+ },
+ "cn-machine-settings.html": {
+  "hash": "178397e0dad3",
+  "lastmod": "2026-12-21"
+ },
+ "cn-control-panels.html": {
+  "hash": "8764d1edcaef",
+  "lastmod": "2026-12-21"
+ },
+ "cn-sensors-and-actuators.html": {
+  "hash": "e3bbb12de399",
+  "lastmod": "2026-12-21"
+ },
+ "cn-conveyors.html": {
+  "hash": "7afd15698d31",
+  "lastmod": "2026-12-21"
+ },
+ "cn-pneumatic-systems.html": {
+  "hash": "8e1d12b72755",
+  "lastmod": "2026-12-21"
+ },
+ "cn-hydraulic-systems.html": {
+  "hash": "0258ac15e004",
+  "lastmod": "2026-12-21"
+ },
+ "cn-motors-and-drives.html": {
+  "hash": "24bcd1eea798",
+  "lastmod": "2026-12-21"
+ },
+ "cn-equipment-manuals.html": {
+  "hash": "63c70bc70230",
+  "lastmod": "2026-12-21"
+ },
+ "cn-preventive-maintenance.html": {
+  "hash": "b27de482d99d",
+  "lastmod": "2026-12-21"
+ },
+ "cn-corrective-maintenance.html": {
+  "hash": "71c6bf0de2de",
+  "lastmod": "2026-12-21"
+ },
+ "cn-predictive-maintenance.html": {
+  "hash": "f08292fd4922",
+  "lastmod": "2026-12-21"
+ },
+ "cn-machine-breakdown.html": {
+  "hash": "6e03620f0dcb",
+  "lastmod": "2026-12-21"
+ },
+ "cn-troubleshooting.html": {
+  "hash": "f3706142081c",
+  "lastmod": "2026-12-21"
+ },
+ "cn-spare-parts-management.html": {
+  "hash": "b95f6c1779c3",
+  "lastmod": "2026-12-21"
+ },
+ "cn-maintenance-planning.html": {
+  "hash": "edd3da40bc7e",
+  "lastmod": "2026-12-21"
+ },
+ "cn-lubrication.html": {
+  "hash": "5fd77abff577",
+  "lastmod": "2026-12-21"
+ },
+ "cn-calibration.html": {
+  "hash": "242fc78f2d59",
+  "lastmod": "2026-12-21"
+ },
+ "cn-maintenance-reports.html": {
+  "hash": "f1488d884309",
+  "lastmod": "2026-12-21"
+ },
+ "cn-personal-protective-equipment-ppe.html": {
+  "hash": "702091384266",
+  "lastmod": "2026-12-21"
+ },
+ "cn-machine-guarding.html": {
+  "hash": "01c2d2d605fa",
+  "lastmod": "2026-12-21"
+ },
+ "cn-lockout-tagout-loto.html": {
+  "hash": "937207749ab8",
+  "lastmod": "2026-12-21"
+ },
+ "cn-electrical-safety.html": {
+  "hash": "4a29ab26fb7a",
+  "lastmod": "2026-12-21"
+ },
+ "cn-chemical-handling.html": {
+  "hash": "ca601dfe4d2d",
+  "lastmod": "2026-12-21"
+ },
+ "cn-fire-prevention.html": {
+  "hash": "7f8145656a91",
+  "lastmod": "2026-12-21"
+ },
+ "cn-emergency-response.html": {
+  "hash": "d035a2e2f105",
+  "lastmod": "2026-12-21"
+ },
+ "cn-near-miss-reporting.html": {
+  "hash": "7c868b5b1436",
+  "lastmod": "2026-12-21"
+ },
+ "cn-environmental-controls.html": {
+  "hash": "2c2895e316c8",
+  "lastmod": "2026-12-21"
+ },
+ "cn-safety-toolbox-talks.html": {
+  "hash": "b7ea3bf48d25",
+  "lastmod": "2026-12-21"
+ },
+ "cn-warehouse-operations.html": {
+  "hash": "cb24749ace1f",
+  "lastmod": "2026-12-21"
+ },
+ "cn-inventory-control.html": {
+  "hash": "50aa7e2017d2",
+  "lastmod": "2026-12-21"
+ },
+ "cn-material-requisition.html": {
+  "hash": "3fcde59a16fa",
+  "lastmod": "2026-12-21"
+ },
+ "cn-receiving-materials.html": {
+  "hash": "55314b584a29",
+  "lastmod": "2026-12-21"
+ },
+ "cn-material-handling.html": {
+  "hash": "6ab6e4e08bd0",
+  "lastmod": "2026-12-21"
+ },
+ "cn-picking-and-packing.html": {
+  "hash": "da0978391741",
+  "lastmod": "2026-12-21"
+ },
+ "cn-shipping-documents.html": {
+  "hash": "406134d6da70",
+  "lastmod": "2026-12-21"
+ },
+ "cn-supplier-delivery.html": {
+  "hash": "4415b4e3bffe",
+  "lastmod": "2026-12-21"
+ },
+ "cn-stock-discrepancy.html": {
+  "hash": "78918f657770",
+  "lastmod": "2026-12-21"
+ },
+ "cn-fifo-and-fefo.html": {
+  "hash": "f73712038700",
+  "lastmod": "2026-12-21"
+ },
+ "cn-engineering-change.html": {
+  "hash": "336a43de6689",
+  "lastmod": "2026-12-21"
+ },
+ "cn-technical-drawings.html": {
+  "hash": "bf41dc8f2d13",
+  "lastmod": "2026-12-21"
+ },
+ "cn-product-specifications.html": {
+  "hash": "1ce8716b363e",
+  "lastmod": "2026-12-21"
+ },
+ "cn-bill-of-materials-bom.html": {
+  "hash": "3a4cae6beab1",
+  "lastmod": "2026-12-21"
+ },
+ "cn-process-validation.html": {
+  "hash": "3578b7467c1b",
+  "lastmod": "2026-12-21"
+ },
+ "cn-continuous-improvement.html": {
+  "hash": "32daf141ddb4",
+  "lastmod": "2026-12-21"
+ },
+ "cn-lean-manufacturing.html": {
+  "hash": "390749ba6561",
+  "lastmod": "2026-12-21"
+ },
+ "cn-5s-workplace-organization.html": {
+  "hash": "90ed83572532",
+  "lastmod": "2026-12-21"
+ },
+ "cn-kaizen-activities.html": {
+  "hash": "93ccc6b48072",
+  "lastmod": "2026-12-21"
+ },
+ "cn-production-trials.html": {
+  "hash": "8be35860aced",
+  "lastmod": "2026-12-21"
+ },
+ "cn-shift-briefing.html": {
+  "hash": "189e24ffeda4",
+  "lastmod": "2026-12-21"
+ },
+ "cn-team-allocation.html": {
+  "hash": "f54bc0ec7c6b",
+  "lastmod": "2026-12-21"
+ },
+ "cn-attendance-and-overtime.html": {
+  "hash": "2908ab7578d2",
+  "lastmod": "2026-12-21"
+ },
+ "cn-on-the-job-training.html": {
+  "hash": "199a40781976",
+  "lastmod": "2026-12-21"
+ },
+ "cn-skill-matrix.html": {
+  "hash": "4780498195d3",
+  "lastmod": "2026-12-21"
+ },
+ "cn-operator-qualification.html": {
+  "hash": "fc721c6b2ca0",
+  "lastmod": "2026-12-21"
+ },
+ "cn-cross-functional-communication.html": {
+  "hash": "07ba65ffa45b",
+  "lastmod": "2026-12-21"
+ },
+ "cn-escalation-procedures.html": {
+  "hash": "0021b3c383ed",
+  "lastmod": "2026-12-21"
+ },
+ "cn-workplace-instructions.html": {
+  "hash": "3a9de41c06ce",
+  "lastmod": "2026-12-21"
+ },
+ "cn-performance-feedback.html": {
+  "hash": "352da5edca2c",
+  "lastmod": "2026-12-21"
+ },
+ "cn-daily-production-report.html": {
+  "hash": "da55e875bf4b",
+  "lastmod": "2026-12-21"
+ },
+ "cn-downtime-report.html": {
+  "hash": "9061ba3aaea0",
+  "lastmod": "2026-12-21"
+ },
+ "cn-defect-report.html": {
+  "hash": "691bd0c900c3",
+  "lastmod": "2026-12-21"
+ },
+ "cn-maintenance-logbook.html": {
+  "hash": "9ccf124c3e22",
+  "lastmod": "2026-12-21"
+ },
+ "cn-inspection-checklist.html": {
+  "hash": "427919282e25",
+  "lastmod": "2026-12-21"
+ },
+ "cn-shift-report.html": {
+  "hash": "ba0be83689a7",
+  "lastmod": "2026-12-21"
+ },
+ "cn-incident-report.html": {
+  "hash": "f898ce43be43",
+  "lastmod": "2026-12-21"
+ },
+ "cn-audit-records.html": {
+  "hash": "c815e3bc2640",
+  "lastmod": "2026-12-21"
+ },
+ "cn-meeting-minutes.html": {
+  "hash": "1f5e21046527",
+  "lastmod": "2026-12-21"
+ },
+ "cn-email-to-suppliers.html": {
+  "hash": "b961cc71b8eb",
+  "lastmod": "2026-12-21"
+ }
+}
