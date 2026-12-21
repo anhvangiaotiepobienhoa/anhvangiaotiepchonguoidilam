@@ -1,4 +1,9 @@
+# Robots.txt
+# Website: Tiếng Anh Giao Tiếp Cho Người Đi Làm
+# Allow all search engines and AI crawlers
+
 User-agent: *
 Allow: /
 
+# Sitemap
 Sitemap: https://anhvangiaotiepchonguoidilam.pages.dev/sitemap.xml
