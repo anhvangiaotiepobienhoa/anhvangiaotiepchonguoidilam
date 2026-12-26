@@ -1,6 +1,6 @@
 # Tiếng Anh Giao Tiếp Cho Người Đi Làm
 
-Website tĩnh nhiều trang cho Cloudflare Pages. Mỗi `ten-trang.html` ở thư mục gốc chạy tại URL `/ten-trang`.
+Website tĩnh nhiều trang cho Cloudflare Pages. Mỗi file `.html` ở thư mục gốc chạy tại URL cùng tên (bỏ `.html`). Mọi trang trừ trang chủ có đuôi `-anh-tieng-giao-tiep-cho-nguoi-di-lam` (khai báo `SUFFIX` trong `render.js`). Trong `seo.config.json` và file `.tpl` vẫn dùng tên ngắn, build tự thêm đuôi.
 
 ## Sửa SEO ở đâu
 Chỉ một tệp: `seo.config.json`.
