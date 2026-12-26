@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import './render.js';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
-const { esc, slug, roleSlug } = globalThis.Render;
+const { esc, slug, roleSlug, SUFFIX, url: pathOf } = globalThis.Render;
 const readText = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const readJson = f => JSON.parse(readText(f));
 const write = (f, c) => { const p = path.join(ROOT, f); if (!fs.existsSync(p) || fs.readFileSync(p, 'utf8') !== c) fs.writeFileSync(p, c); };
@@ -17,8 +17,10 @@ const S = cfg.site;
 const data = readJson('data.json');
 const lessons = readJson('industrial_lessons.json');
 const ADDRESS = `${S.streetAddress}, ${S.ward}, ${S.city}`;
-const abs = s => S.url + '/' + s;
-const href = s => '/' + s;
+const abs = s => S.url + pathOf(s);
+const href = pathOf;
+const assetUrl = name => S.url + '/' + name;
+const fileOf = s => s ? s + SUFFIX + '.html' : 'index.html';
 const V = f => `/${f}?v=${sha(readText(f))}`;
 
 function templates(file) {
@@ -202,13 +204,13 @@ const orgId = S.url + '/#school';
 function jsonLd(p, html) {
   const url = abs(p.slug);
   const g = [
-    { '@type': ['EducationalOrganization', 'LocalBusiness'], '@id': orgId, name: S.name, url: S.url + '/', telephone: '+84' + S.phoneRaw.slice(1), image: abs(S.image), logo: abs('icon-512.png'), address: { '@type': 'PostalAddress', streetAddress: S.streetAddress, addressLocality: S.ward, addressRegion: S.city, addressCountry: 'VN' }, geo: { '@type': 'GeoCoordinates', latitude: S.latitude, longitude: S.longitude }, areaServed: S.areaServed },
+    { '@type': ['EducationalOrganization', 'LocalBusiness'], '@id': orgId, name: S.name, url: S.url + '/', telephone: '+84' + S.phoneRaw.slice(1), image: assetUrl(S.image), logo: assetUrl('icon-512.png'), address: { '@type': 'PostalAddress', streetAddress: S.streetAddress, addressLocality: S.ward, addressRegion: S.city, addressCountry: 'VN' }, geo: { '@type': 'GeoCoordinates', latitude: S.latitude, longitude: S.longitude }, areaServed: S.areaServed },
     { '@type': 'WebSite', '@id': S.url + '/#website', name: S.name, url: S.url + '/', inLanguage: 'vi', publisher: { '@id': orgId } },
     { '@type': 'WebPage', '@id': url + '#webpage', url, name: p.title, description: p.description, inLanguage: 'vi-VN', isPartOf: { '@id': S.url + '/#website' }, about: { '@id': orgId }, dateModified: '__LASTMOD__', ...(p.slug ? { breadcrumb: { '@id': url + '#breadcrumb' } } : {}) }
   ];
   if (p.slug) g.push({ '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: crumbs(p).map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: crumbName(c), item: abs(c.slug) })) });
   if (p.slug === COURSE) g.push({ '@type': 'Course', '@id': url + '#course', name: p.h1, description: p.description, url, inLanguage: 'vi', provider: { '@id': orgId } });
-  if (p.kind === 'guide' || p.kind === 'lesson' || p.kind === 'role') g.push({ '@type': 'Article', '@id': url + '#article', headline: p.h1, description: p.description, inLanguage: 'vi', image: abs(S.image), dateModified: '__LASTMOD__', author: { '@id': orgId }, publisher: { '@id': orgId }, mainEntityOfPage: { '@id': url + '#webpage' } });
+  if (p.kind === 'guide' || p.kind === 'lesson' || p.kind === 'role') g.push({ '@type': 'Article', '@id': url + '#article', headline: p.h1, description: p.description, inLanguage: 'vi', image: assetUrl(S.image), dateModified: '__LASTMOD__', author: { '@id': orgId }, publisher: { '@id': orgId }, mainEntityOfPage: { '@id': url + '#webpage' } });
   const faq = faqOf(html);
   if (faq.length) g.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c');
@@ -216,7 +218,7 @@ function jsonLd(p, html) {
 
 /* ---------- Khung trang ---------- */
 const FONTS = 'https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Noto+Serif:wght@400;700&amp;display=swap';
-const HASH_REDIRECT = `<script>(function(){var m=${JSON.stringify(ANCHORS)},h=location.hash.slice(1);if(h.indexOf('industrial-')===0&&h!=='industrial-library-real'){location.replace('/cn-'+h.slice(11))}else if(m[h]){location.replace('/'+m[h])}})();</script>\n`;
+const HASH_REDIRECT = `<script>(function(){var m=${JSON.stringify(ANCHORS)},h=location.hash.slice(1);if(h.indexOf('industrial-')===0&&h!=='industrial-library-real'){location.replace('/cn-'+h.slice(11)+'${SUFFIX}')}else if(m[h]){location.replace('/'+m[h]+'${SUFFIX}')}})();</script>\n`;
 
 function head(p, html, css) {
   const noindex = p.kind === 'lesson' && S.indexDraftLessons === false;
@@ -238,12 +240,12 @@ function head(p, html, css) {
 <meta property="og:title" content="${esc(p.title)}">
 <meta property="og:description" content="${esc(p.description)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${abs(S.image)}">
+<meta property="og:image" content="${assetUrl(S.image)}">
 <meta property="og:image:alt" content="Khóa học Tiếng Anh Giao Tiếp dành cho người đi làm tại Biên Hoà">
 ${type === 'article' ? p.hashtags.split(/\s+/).map(t => `<meta property="article:tag" content="${esc(t.slice(1))}">`).join('\n') + '\n' : ''}<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(p.title)}">
 <meta name="twitter:description" content="${esc(p.description)}">
-<meta name="twitter:image" content="${abs(S.image)}">
+<meta name="twitter:image" content="${assetUrl(S.image)}">
 <meta name="hashtags" content="${esc(p.hashtags)}">
 <meta name="theme-color" content="#0f3d3e">
 ${p.kind === 'guide' ? '' : '<meta name="color-scheme" content="light dark">\n'}<link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -338,6 +340,8 @@ ${floating}
 }
 
 /* ---------- Xuất file ---------- */
+// Đổi mọi href viết tay (trong .tpl và trong file này) sang URL mới; URL đã đổi thì giữ nguyên.
+const linkify = h => h.replace(/href="\/([\w-]+)([?#][^"]*)?"/g, (m, s, tail = '') => pages.has(s) ? `href="${href(s)}${tail}"` : m);
 const old = fs.existsSync(path.join(ROOT, 'build-manifest.json')) ? readJson('build-manifest.json') : {};
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Ho_Chi_Minh' }).format(new Date());
 const manifest = {}, search = [];
@@ -345,10 +349,10 @@ for (const p of pages.values()) {
   const main = p.kind === 'guide' ? relink(p.body).replace('<!--H1-->', `<h1>${esc(p.h1)}</h1>`) : body(p);
   // lastmod chỉ đổi khi tiêu đề/mô tả/nội dung chính đổi (không tính menu, chân trang, mã phiên bản CSS)
   const hash = sha([p.title, p.description, p.keywords, p.hashtags, p.h1, main].join('\n'));
-  const file = (p.slug || 'index') + '.html';
+  const file = fileOf(p.slug);
   const lastmod = old[file]?.hash === hash ? old[file].lastmod : today;
   manifest[file] = { hash, lastmod };
-  write(file, (p.kind === 'guide' ? guidePage : appPage)(p, main).replace(/"__LASTMOD__"/g, `"${lastmod}"`));
+  write(file, linkify((p.kind === 'guide' ? guidePage : appPage)(p, main)).replace(/"__LASTMOD__"/g, `"${lastmod}"`));
   search.push({ u: href(p.slug), t: p.h1, x: strip(main).slice(0, 2500) });
 }
 for (const f of Object.keys(old)) if (!manifest[f] && /^[\w-]+\.html$/.test(f)) fs.rmSync(path.join(ROOT, f), { force: true });
@@ -358,7 +362,7 @@ write('search-index.json', JSON.stringify(search) + '\n');
 const indexed = [...pages.values()].filter(p => !(p.kind === 'lesson' && S.indexDraftLessons === false));
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${indexed.map(p => `  <url><loc>${abs(p.slug)}</loc><lastmod>${manifest[(p.slug || 'index') + '.html'].lastmod}</lastmod></url>`).join('\n')}
+${indexed.map(p => `  <url><loc>${abs(p.slug)}</loc><lastmod>${manifest[fileOf(p.slug)].lastmod}</lastmod></url>`).join('\n')}
 </urlset>
 `);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${S.url}/sitemap.xml\n`);
@@ -379,7 +383,7 @@ ${sec('Giao tiếp đời sống', life)}
 ${sec('Vị trí công việc', roles)}
 ${sec('Tiếng Anh công nghiệp', [...domains, ...lessonPages])}`);
 // URL cũ → URL mới
-write('_redirects', guideT.filter(g => /^tieng-anh-/.test(g.id)).flatMap(g => [`/${g.id}.html /${g.id} 301`, `/${g.id}/ /${g.id} 301`]).join('\n') + '\n');
+write('_redirects', [...pages.keys()].filter(Boolean).flatMap(s => [s, `${s}.html`, `${s}/`].map(old => `/${old} ${href(s)} 301`)).join('\n') + '\n');
 const PRIVATE = ['/*.md', '/*.mjs', '/*.sql', '/*.tpl', '/seo.config.json', '/data.json', '/build-manifest.json', '/search-index.json', '/industrial_lessons.json'];
 write('_headers', `/*
   X-Content-Type-Options: nosniff

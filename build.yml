@@ -15,11 +15,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node build.cjs && node check.cjs
+      - run: node build.mjs && node check.mjs
       - name: Verify deterministic build
         run: |
           git add -A
-          node build.cjs
+          node build.mjs
           git diff --exit-code
       - name: Commit generated files
         run: |

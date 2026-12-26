@@ -139,7 +139,7 @@
     const render = () => {
       const t = search.value.trim().toLocaleLowerCase('vi'), g = group.value;
       const found = DATA.map((x, i) => ({ x, i })).filter(({ x }) => (!g || x[0] === g) && (!t || x.join(' ').toLocaleLowerCase('vi').includes(t)));
-      list.innerHTML = found.length ? found.map(({ x, i }) => `<a href="/${R.roleSlug(x)}" class="role-choice" data-role="${i}" aria-pressed="${i === active}"><strong>${esc(x[1])}</strong><small>${esc(x[0])}</small></a>`).join('') : '<p>Không tìm thấy vị trí. Hãy thử từ khóa khác.</p>';
+      list.innerHTML = found.length ? found.map(({ x, i }) => `<a href="${R.url(R.roleSlug(x))}" class="role-choice" data-role="${i}" aria-pressed="${i === active}"><strong>${esc(x[1])}</strong><small>${esc(x[0])}</small></a>`).join('') : '<p>Không tìm thấy vị trí. Hãy thử từ khóa khác.</p>';
       if (found.length) show(found.some(z => z.i === active) ? active : found[0].i);
     };
     list.addEventListener('click', e => {
@@ -171,7 +171,7 @@
       const t = normalize(search.value.trim()), d = domain.value;
       const found = lessons.map((x, i) => ({ x, i })).filter(({ x }) => (!d || x.domain === d) && (!t || normalize(searchText(x)).includes(t)));
       count.textContent = `${found.length} / ${lessons.length} chuyên mục`;
-      irList.innerHTML = found.map(({ x, i }) => `<a href="/cn-${R.slug(x.title)}" class="ir-topic" data-i="${i}" aria-pressed="${i === activeIndex}"><small>${esc(x.domain)}</small><strong>${esc(x.title)}</strong><span class="ir-draft">Bản thảo · chờ thẩm định</span></a>`).join('') || '<p>Không tìm thấy chủ đề phù hợp.</p>';
+      irList.innerHTML = found.map(({ x, i }) => `<a href="${R.url('cn-' + R.slug(x.title))}" class="ir-topic" data-i="${i}" aria-pressed="${i === activeIndex}"><small>${esc(x.domain)}</small><strong>${esc(x.title)}</strong><span class="ir-draft">Bản thảo · chờ thẩm định</span></a>`).join('') || '<p>Không tìm thấy chủ đề phù hợp.</p>';
       if (found.length) { if (!found.some(z => z.i === activeIndex)) select(found[0].i); }
       else { activeIndex = -1; detail.innerHTML = '<h3>Không tìm thấy chuyên mục</h3><p>Thử từ khóa khác hoặc chọn lại nhóm chuyên môn.</p>'; }
     };
